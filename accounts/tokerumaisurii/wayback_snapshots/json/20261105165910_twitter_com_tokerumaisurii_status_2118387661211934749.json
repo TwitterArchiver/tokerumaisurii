@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2118289331089818015",
+    "created_at": "2026-11-05T16:59:10.000Z",
+    "display_text_range": [
+      17,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T17:59:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118387661211934749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2104932131076296704",
+          "start": 0,
+          "username": "d1i1s1obedience"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118387661211934749",
+    "in_reply_to_user_id": "2104932131076296704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118289331089818015",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@d1i1s1obedience 你还真说中了，不只是现在，实则Fackbook这个玩意起家就是侵犯隐私出来的。最开始他们做了个Facemash是抓取学生照片然后展示出来给人挑选评价哪个好看的。后面重做成了数字校友册通讯录之类的东西。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2118289331089818015].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2118289331089818015",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2118289331089818015"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2118289331089818015",
+        "created_at": "2026-11-05T16:59:10.000Z",
+        "display_text_range": [
+          17,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:59:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118387661211934749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2104932131076296704",
+              "start": 0,
+              "username": "d1i1s1obedience"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118387661211934749",
+        "in_reply_to_user_id": "2104932131076296704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118289331089818015",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@d1i1s1obedience 你还真说中了，不只是现在，实则Fackbook这个玩意起家就是侵犯隐私出来的。最开始他们做了个Facemash是抓取学生照片然后展示出来给人挑选评价哪个好看的。后面重做成了数字校友册通讯录之类的东西。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118387661211934749",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4589,
+          "following_count": 369,
+          "like_count": 143767,
+          "listed_count": 17,
+          "media_count": 1656,
+          "tweet_count": 25048
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T13:53:40.000Z",
+        "description": "🏳️‍⚧️⚢\n請同意我的關注請求，求求了，我想找回你們\n想知道我是誰可以私我，不要公開詢問",
+        "id": "2104932131076296704",
+        "is_identity_verified": false,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2107538366933946431",
+        "name": "深缄",
+        "pinned_tweet_id": "2107811412987048367",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104934641115504640/gMLAmoy5_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 107,
+          "following_count": 388,
+          "like_count": 492,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 805
+        },
+        "url": "",
+        "username": "d1i1s1obedience",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

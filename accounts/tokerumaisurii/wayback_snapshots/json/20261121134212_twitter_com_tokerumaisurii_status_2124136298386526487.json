@@ -1,0 +1,546 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television Show Genres",
+          "id": "22",
+          "name": "TV Genres"
+        },
+        "entity": {
+          "id": "1469004845403164673",
+          "name": "Special TV programs"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1469004845403164673",
+          "name": "Special TV programs"
+        }
+      }
+    ],
+    "conversation_id": "2124136298386526487",
+    "created_at": "2026-11-21T13:42:12.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:42:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124136298386526487"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/akendfieldjp/s…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/akendfieldjp/status/2124120643675320522",
+          "start": 32,
+          "url": "https://t.co/VC5Q3iPSG1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124136298386526487",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124120643675320522",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我好喜欢这个眨眼睛萌萌小妹妹我要和她和阿达希尔搞一夫一妻制！！ https://t.co/VC5Q3iPSG1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1716,
+        "media_key": "3_2124106857547739137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpX7tUasAEu0oh.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107133495250944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYLxTbkAANHsX.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107148804431872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYMqVbIAAjAa-.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107164256251904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYNj5bMAAieSM.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107179779395584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYOdubkAAYEkq.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107192735608832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYPN_bsAACvue.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1716,
+        "media_key": "3_2124107207231062016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpYQD_awAAAAiI.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television Show Genres",
+              "id": "22",
+              "name": "TV Genres"
+            },
+            "entity": {
+              "id": "1469004845403164673",
+              "name": "Special TV programs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1469004845403164673",
+              "name": "Special TV programs"
+            }
+          }
+        ],
+        "conversation_id": "2124136298386526487",
+        "created_at": "2026-11-21T13:42:12.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:42:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124136298386526487"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akendfieldjp/s…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/akendfieldjp/status/2124120643675320522",
+              "start": 32,
+              "url": "https://t.co/VC5Q3iPSG1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124136298386526487",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124120643675320522",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我好喜欢这个眨眼睛萌萌小妹妹我要和她和阿达希尔搞一夫一妻制！！ https://t.co/VC5Q3iPSG1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124106857547739137",
+            "3_2124107133495250944",
+            "3_2124107148804431872",
+            "3_2124107164256251904",
+            "3_2124107179779395584",
+            "3_2124107192735608832",
+            "3_2124107207231062016"
+          ]
+        },
+        "author_id": "1501137618150760448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television Show Genres",
+              "id": "22",
+              "name": "TV Genres"
+            },
+            "entity": {
+              "id": "1469004845403164673",
+              "name": "Special TV programs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1469004845403164673",
+              "name": "Special TV programs"
+            }
+          }
+        ],
+        "conversation_id": "2124120643675320522",
+        "created_at": "2026-11-21T12:40:00.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124120643675320522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/1",
+              "media_key": "3_2124106857547739137",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/2",
+              "media_key": "3_2124107133495250944",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/3",
+              "media_key": "3_2124107148804431872",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/4",
+              "media_key": "3_2124107164256251904",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/5",
+              "media_key": "3_2124107179779395584",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/6",
+              "media_key": "3_2124107192735608832",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            },
+            {
+              "display_url": "pic.x.com/XlMvMHyBL6",
+              "end": 137,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124120643675320522/photo/7",
+              "media_key": "3_2124107207231062016",
+              "start": 114,
+              "url": "https://t.co/XlMvMHyBL6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124120643675320522",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124106857547739137"
+          },
+          {
+            "media_key": "3_2124107133495250944"
+          },
+          {
+            "media_key": "3_2124107148804431872"
+          },
+          {
+            "media_key": "3_2124107164256251904"
+          },
+          {
+            "media_key": "3_2124107179779395584"
+          },
+          {
+            "media_key": "3_2124107192735608832"
+          },
+          {
+            "media_key": "3_2124107207231062016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 692,
+          "impression_count": 284257,
+          "like_count": 7323,
+          "quote_count": 419,
+          "reply_count": 18,
+          "retweet_count": 3732
+        },
+        "reply_settings": "everyone",
+        "text": "【エンドフィールド特番 情報公開】\n\n▼-------------------------------▼\n\n                      礎石\n\n▲-------------------------------▲ https://t.co/XlMvMHyBL6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124136298386526487",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4538,
+          "following_count": 273,
+          "like_count": 147372,
+          "listed_count": 18,
+          "media_count": 1703,
+          "tweet_count": 25520
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-08T10:07:58.000Z",
+        "description": "#エンドフィールド 2026年1月22日に配信開始！\nダウンロードしてPS5/iOS/Android/PCでプレイ▶\nhttps://t.co/MeMhuOUJly\n\n◆GRYPHLINEが贈る3Dリアルタイム戦略RPG「#アークナイツエンドフィールド」の公式アカウント◆",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "エンドフィールド"
+              },
+              {
+                "end": 126,
+                "start": 111,
+                "tag": "アークナイツエンドフィールド"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "akendfield.gryphline.com/d27t/a992cp4x",
+                "end": 82,
+                "expanded_url": "https://akendfield.gryphline.com/d27t/a992cp4x",
+                "start": 59,
+                "url": "https://t.co/MeMhuOUJly"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@arknightsendf…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@arknightsendfieldJP",
+                "start": 0,
+                "url": "https://t.co/UYlZXgv0po"
+              }
+            ]
+          }
+        },
+        "id": "1501137618150760448",
+        "is_identity_verified": false,
+        "location": "タロII",
+        "most_recent_tweet_id": "2124135506799968352",
+        "name": "アークナイツ：エンドフィールド",
+        "pinned_tweet_id": "2124104285713776940",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1501137618150760448/1795263170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984223053996507136/cqoXlK8d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512173,
+          "following_count": 6,
+          "like_count": 100,
+          "listed_count": 1974,
+          "media_count": 1109,
+          "tweet_count": 1269
+        },
+        "url": "https://t.co/UYlZXgv0po",
+        "username": "AKEndfieldJP",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

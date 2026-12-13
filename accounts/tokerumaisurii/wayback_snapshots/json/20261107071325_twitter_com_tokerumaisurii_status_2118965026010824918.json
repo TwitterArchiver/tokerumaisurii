@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118965021262708737"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "conversation_id": "2118965026010824918",
+    "created_at": "2026-11-07T07:13:25.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:13:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118965026010824918"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kndbx5GCaC",
+          "end": 31,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2118965026010824918/photo/1",
+          "media_key": "3_2118965021262708737",
+          "start": 8,
+          "url": "https://t.co/Kndbx5GCaC"
+        },
+        {
+          "display_url": "x.com/tokerumaisurii…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/tokerumaisurii/status/2118810527841607740",
+          "start": 32,
+          "url": "https://t.co/oAvofTuteT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118965026010824918",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118965021262708737"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118810527841607740",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "说了一些小兔话 https://t.co/Kndbx5GCaC https://t.co/oAvofTuteT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118965021262708737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgTdcfXgAEF5KZ.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118965021262708737"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "conversation_id": "2118965026010824918",
+        "created_at": "2026-11-07T07:13:25.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:13:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118965026010824918"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kndbx5GCaC",
+              "end": 31,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2118965026010824918/photo/1",
+              "media_key": "3_2118965021262708737",
+              "start": 8,
+              "url": "https://t.co/Kndbx5GCaC"
+            },
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2118810527841607740",
+              "start": 32,
+              "url": "https://t.co/oAvofTuteT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118965026010824918",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118965021262708737"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118810527841607740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "说了一些小兔话 https://t.co/Kndbx5GCaC https://t.co/oAvofTuteT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2118810527841607740",
+        "created_at": "2026-11-06T20:59:30.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T21:59:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118810527841607740"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2118736242489864251",
+              "start": 131,
+              "url": "https://t.co/bAX3z8eNtD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118810527841607740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 944,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118736242489864251",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的天啊，乐不思蜀！！！前几个月一直在Claude Code Desktop和Zed之间切来切去过的是什么苦日子啊，现在一个IntelliJ IDEA无缝融合一切工作简直爽到爆炸了！！！\n\n（小虚空在IntelliJ IDEA图书馆和Kimi娘幸福约会中……） https://t.co/bAX3z8eNtD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118965026010824918",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4590,
+          "following_count": 369,
+          "like_count": 144089,
+          "listed_count": 17,
+          "media_count": 1663,
+          "tweet_count": 25090
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1631721404969230349",
+          "name": "GooglePay"
+        }
+      }
+    ],
+    "conversation_id": "2126931594296672478",
+    "created_at": "2026-11-30T00:39:26.000Z",
+    "display_text_range": [
+      10,
+      165
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T01:39:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127200798299844766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1373080083703894019",
+          "start": 0,
+          "username": "JiaHe888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127200798299844766",
+    "in_reply_to_user_id": "1373080083703894019",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126931594296672478",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JiaHe888 是这样没错，确实国内大家普遍不熟悉信用卡的一些流程，可是不熟悉的还有另一面，就是可以这样做的代价：这种dispute退款很容易被商家报复性/防御性拉黑，如果是直付的A\\倒还好（毕竟已经封号了），但像这里经过Google Pay付的单子做chargeback的话，那很容易整个谷歌账号支付资料就被标记了甚至封了。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126931561409028097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRg_HNaIAEZuif.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126931561362960384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRg_HCbMAAt3b3.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126931561354518529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRg_HAaYAEHO-i.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1631721404969230349",
+              "name": "GooglePay"
+            }
+          }
+        ],
+        "conversation_id": "2126931594296672478",
+        "created_at": "2026-11-30T00:39:26.000Z",
+        "display_text_range": [
+          10,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T01:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127200798299844766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1373080083703894019",
+              "start": 0,
+              "username": "JiaHe888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127200798299844766",
+        "in_reply_to_user_id": "1373080083703894019",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126931594296672478",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JiaHe888 是这样没错，确实国内大家普遍不熟悉信用卡的一些流程，可是不熟悉的还有另一面，就是可以这样做的代价：这种dispute退款很容易被商家报复性/防御性拉黑，如果是直付的A\\倒还好（毕竟已经封号了），但像这里经过Google Pay付的单子做chargeback的话，那很容易整个谷歌账号支付资料就被标记了甚至封了。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126931561409028097",
+            "3_2126931561362960384",
+            "3_2126931561354518529"
+          ]
+        },
+        "author_id": "1373080083703894019",
+        "conversation_id": "2126931594296672478",
+        "created_at": "2026-11-29T06:49:43.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:49:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126931594296672478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s8tmNZ9Djg",
+              "end": 172,
+              "expanded_url": "https://x.com/JiaHe888/status/2126931594296672478/photo/1",
+              "media_key": "3_2126931561409028097",
+              "start": 149,
+              "url": "https://t.co/s8tmNZ9Djg"
+            },
+            {
+              "display_url": "pic.x.com/s8tmNZ9Djg",
+              "end": 172,
+              "expanded_url": "https://x.com/JiaHe888/status/2126931594296672478/photo/2",
+              "media_key": "3_2126931561362960384",
+              "start": 149,
+              "url": "https://t.co/s8tmNZ9Djg"
+            },
+            {
+              "display_url": "pic.x.com/s8tmNZ9Djg",
+              "end": 172,
+              "expanded_url": "https://x.com/JiaHe888/status/2126931594296672478/photo/3",
+              "media_key": "3_2126931561354518529",
+              "start": 149,
+              "url": "https://t.co/s8tmNZ9Djg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126931594296672478",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126931561409028097"
+          },
+          {
+            "media_key": "3_2126931561362960384"
+          },
+          {
+            "media_key": "3_2126931561354518529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 318,
+          "impression_count": 145032,
+          "like_count": 1007,
+          "quote_count": 2,
+          "reply_count": 122,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "A畜封号不退款这个事情似乎已经成了中文Ai圈的一种“政治正确”了，为了显得自己很懂Claude，自己用过Claude就是人上人了。但是实际上Claude被永封了的话是可以打电话叫银行去帮你要钱的（按比例退款）。招行处理速度还是很快的。我是10月30号被封的，当天提交的工单，11号就把钱退回来了。 https://t.co/s8tmNZ9Djg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127200798299844766",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4585,
+          "following_count": 277,
+          "like_count": 149562,
+          "listed_count": 17,
+          "media_count": 1727,
+          "tweet_count": 25823
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-20T01:13:06.000Z",
+        "description": "没成为优秀的人，抱歉...",
+        "id": "1373080083703894019",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127188915882979628",
+        "name": "再見亦是淚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373080083703894019/1732270831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023809220274253827/xs0R0L1H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14418,
+          "following_count": 494,
+          "like_count": 91042,
+          "listed_count": 14,
+          "media_count": 714,
+          "tweet_count": 3167
+        },
+        "url": "",
+        "username": "JiaHe888",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2121584973811691803",
+    "created_at": "2026-11-14T13:09:03.000Z",
+    "display_text_range": [
+      11,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T14:09:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121591238554169443"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "121908437",
+          "start": 0,
+          "username": "tualatrix"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121591238554169443",
+    "in_reply_to_user_id": "121908437",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121584973811691803",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tualatrix 请问这个panel是什么app呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2121584967021219840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFiSXAb0AAOz7-.jpg",
+        "width": 1346
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2121584973811691803",
+        "created_at": "2026-11-14T13:09:03.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:09:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121591238554169443"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "121908437",
+              "start": 0,
+              "username": "tualatrix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121591238554169443",
+        "in_reply_to_user_id": "121908437",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121584973811691803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tualatrix 请问这个panel是什么app呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121584967021219840"
+          ]
+        },
+        "author_id": "121908437",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121584973811691803",
+        "created_at": "2026-11-14T12:44:09.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:44:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121584973811691803"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JWs4ymEipt",
+              "end": 146,
+              "expanded_url": "https://x.com/tualatrix/status/2121584973811691803/photo/1",
+              "media_key": "3_2121584967021219840",
+              "start": 123,
+              "url": "https://t.co/JWs4ymEipt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121584973811691803",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121584967021219840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1624,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天把一周的 Gemini 4 Argon 用完了，然后又用很久的 Gemini 4 Hydrogen，合计 30% 的一周额度。可以谈谈感受了，一句话：Gemini 4 能干活，也不是催一下干一下的那种，给我完成了很多任务。继续用，感觉不错！ https://t.co/JWs4ymEipt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121591238554169443",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4607,
+          "following_count": 369,
+          "like_count": 145196,
+          "listed_count": 17,
+          "media_count": 1678,
+          "tweet_count": 25233
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-03-11T00:35:59.000Z",
+        "description": "新晋奶爸，生活在杭州良渚的开发者。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "imtx.me",
+                "end": 23,
+                "expanded_url": "https://imtx.me",
+                "start": 0,
+                "url": "https://t.co/NP9nPh438N"
+              }
+            ]
+          }
+        },
+        "id": "121908437",
+        "is_identity_verified": true,
+        "location": "Hangzhou, China",
+        "most_recent_tweet_id": "2121589223346376791",
+        "name": "图拉鼎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/121908437/1794412901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/675270246509350912/lV9-F5ey_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113741,
+          "following_count": 1421,
+          "like_count": 26125,
+          "listed_count": 1188,
+          "media_count": 21066,
+          "tweet_count": 112133
+        },
+        "url": "https://t.co/NP9nPh438N",
+        "username": "tualatrix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

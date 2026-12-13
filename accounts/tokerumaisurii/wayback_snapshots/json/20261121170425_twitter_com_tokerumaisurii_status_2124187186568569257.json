@@ -1,0 +1,613 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "All the action from Major League Soccer.",
+          "id": "10000279589",
+          "name": "MLS Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10029304577",
+          "name": "MLS Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10042758273",
+          "name": "MLS"
+        }
+      }
+    ],
+    "conversation_id": "2124187186568569257",
+    "created_at": "2026-11-21T17:04:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:04:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124187186568569257"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1111324340136534016",
+          "start": 3,
+          "username": "GrapheneOS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124187186568569257",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 141
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124158267123233056",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GrapheneOS: We made a proof of concept RCS messaging app. It already has end-to-end encryption with MLS compatible with Google Messages…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 75450,
+        "height": 1080,
+        "media_key": "13_2124157096337760256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124157096337760256/img/5yxaHhxVf3dxjWrX.jpg",
+        "public_metrics": {
+          "view_count": 12476
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124157096337760256/vid/avc1/640x360/Gi9jsjNG0MvOi8Zl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124157096337760256/vid/avc1/1280x720/2EvvhJlz9zDxBJTJ.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124157096337760256/vid/avc1/480x270/_Wj1N89M9qJT7GhS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124157096337760256/pl/xH1U97835gAR8Swb.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124157096337760256/vid/avc1/1920x1080/pINbaEJ4n2bkNZPj.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "All the action from Major League Soccer.",
+              "id": "10000279589",
+              "name": "MLS Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10029304577",
+              "name": "MLS Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042758273",
+              "name": "MLS"
+            }
+          }
+        ],
+        "conversation_id": "2124187186568569257",
+        "created_at": "2026-11-21T17:04:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:04:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124187186568569257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1111324340136534016",
+              "start": 3,
+              "username": "GrapheneOS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124187186568569257",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 141
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124158267123233056",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GrapheneOS: We made a proof of concept RCS messaging app. It already has end-to-end encryption with MLS compatible with Google Messages…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124157096337760256"
+          ]
+        },
+        "author_id": "1111324340136534016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "All the action from Major League Soccer.",
+              "id": "10000279589",
+              "name": "MLS Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10029304577",
+              "name": "MLS Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042758273",
+              "name": "MLS"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2124158267123233056",
+        "created_at": "2026-11-21T15:09:30.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:09:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124158267123233056"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jzCTCCKrIQ",
+              "end": 301,
+              "expanded_url": "https://x.com/GrapheneOS/status/2124158267123233056/video/1",
+              "media_key": "13_2124157096337760256",
+              "start": 278,
+              "url": "https://t.co/jzCTCCKrIQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124158267123233056",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124157096337760256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 255,
+          "impression_count": 22888,
+          "like_count": 1552,
+          "quote_count": 10,
+          "reply_count": 59,
+          "retweet_count": 141
+        },
+        "reply_settings": "everyone",
+        "text": "We made a proof of concept RCS messaging app. It already has end-to-end encryption with MLS compatible with Google Messages and iOS, typing indicators, delivery/read receipts, reactions and media/file sharing. We'll use what was learned to integrate RCS into our Messaging app. https://t.co/jzCTCCKrIQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124187186568569257",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4538,
+          "following_count": 273,
+          "like_count": 147517,
+          "listed_count": 18,
+          "media_count": 1703,
+          "tweet_count": 25531
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-28T17:49:04.000Z",
+        "description": "Open source privacy and security focused mobile OS with Android app compatibility.\n\nForum, Discord and Matrix: https://t.co/C0RaJbZosj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "grapheneos.org/contact#commun…",
+                "end": 134,
+                "expanded_url": "https://grapheneos.org/contact#community",
+                "start": 111,
+                "url": "https://t.co/C0RaJbZosj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grapheneos.org",
+                "end": 23,
+                "expanded_url": "https://grapheneos.org/",
+                "start": 0,
+                "url": "https://t.co/yqHm8Lauji"
+              }
+            ]
+          }
+        },
+        "id": "1111324340136534016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124187072990744837",
+        "name": "GrapheneOS",
+        "pinned_tweet_id": "2118769872305791349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111324340136534016/1722963519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1747709979220402176/LWwcvNYH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152072,
+          "following_count": 0,
+          "like_count": 13462,
+          "listed_count": 912,
+          "media_count": 74,
+          "tweet_count": 45486
+        },
+        "url": "https://t.co/yqHm8Lauji",
+        "username": "GrapheneOS",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

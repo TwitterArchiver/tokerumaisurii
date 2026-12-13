@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2123187576765022517",
+    "created_at": "2026-11-19T03:03:24.000Z",
+    "display_text_range": [
+      16,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:03:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123250763136679953"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1641643457214300161",
+          "start": 0,
+          "username": "satsuki__sekai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123250763136679953",
+    "in_reply_to_user_id": "1641643457214300161",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123187576765022517",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@satsuki__sekai 对的对的 打舞萌最大的福利就是冬天随时翻出一堆厚手套"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2123187576765022517].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2123187576765022517",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2123187576765022517"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2123187576765022517",
+        "created_at": "2026-11-19T03:03:24.000Z",
+        "display_text_range": [
+          16,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:03:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123250763136679953"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1641643457214300161",
+              "start": 0,
+              "username": "satsuki__sekai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123250763136679953",
+        "in_reply_to_user_id": "1641643457214300161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123187576765022517",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@satsuki__sekai 对的对的 打舞萌最大的福利就是冬天随时翻出一堆厚手套"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123250763136679953",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4535,
+          "following_count": 270,
+          "like_count": 146833,
+          "listed_count": 17,
+          "media_count": 1690,
+          "tweet_count": 25422
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-31T03:28:03.000Z",
+        "description": "サツキ セカイ｜请不要找我要互关 ｜🇨🇦 ｜ 绝赞恋爱中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/satsuki69587",
+                "end": 23,
+                "expanded_url": "https://ngl.link/satsuki69587",
+                "start": 0,
+                "url": "https://t.co/VjHEIaQkd2"
+              }
+            ]
+          }
+        },
+        "id": "1641643457214300161",
+        "is_identity_verified": false,
+        "location": "BC",
+        "most_recent_tweet_id": "2123161101416489388",
+        "name": "月月神",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641643457214300161/1693728011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054753976239919104/equ6ZsF-_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 930,
+          "following_count": 1067,
+          "like_count": 68526,
+          "listed_count": 4,
+          "media_count": 2305,
+          "tweet_count": 25816
+        },
+        "url": "https://t.co/VjHEIaQkd2",
+        "username": "satsuki__sekai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

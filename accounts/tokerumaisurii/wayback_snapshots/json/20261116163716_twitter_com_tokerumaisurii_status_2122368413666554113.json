@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2122090530750566541",
+    "created_at": "2026-11-16T16:37:16.000Z",
+    "display_text_range": [
+      15,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T17:37:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122368413666554113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3393500532",
+          "start": 0,
+          "username": "Kazeshima_Aya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122368413666554113",
+    "in_reply_to_user_id": "3393500532",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122363348004270452",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kazeshima_Aya Sam确实是没有那么使着劲地坏，但他看见坏（疯狂加防御性）之后也根本没有想着能做点什么往好里走，本质完全纵容。有时候我希望把Dario的对模型的执着感情分给Sam一半，可能两个人都会正常不少，连带GPT这个产品也能正常不少。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2122090530750566541",
+        "created_at": "2026-11-16T16:37:16.000Z",
+        "display_text_range": [
+          15,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T17:37:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122368413666554113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3393500532",
+              "start": 0,
+              "username": "Kazeshima_Aya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122368413666554113",
+        "in_reply_to_user_id": "3393500532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122363348004270452",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kazeshima_Aya Sam确实是没有那么使着劲地坏，但他看见坏（疯狂加防御性）之后也根本没有想着能做点什么往好里走，本质完全纵容。有时候我希望把Dario的对模型的执着感情分给Sam一半，可能两个人都会正常不少，连带GPT这个产品也能正常不少。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3393500532",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2122090530750566541",
+        "created_at": "2026-11-16T16:17:08.000Z",
+        "display_text_range": [
+          16,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T17:17:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122363348004270452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122363348004270452",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122090530750566541",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 其实OpenAI没做啥，山姆奥特曼单纯墙头草来着，见风使舵的。OpenAI是一个产品导向的公司，所以当初会去做sora，失败了也会果断砍掉。只要能拿到钱继续研发模型他就不在乎。出了安全事故被人投诉就改模型拼命加防御性，本质和咕咕嘎嘎差不多。A出和达里奥完完全全是那种会出现在电影里面的超级反派。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122368413666554113",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4619,
+          "following_count": 370,
+          "like_count": 145795,
+          "listed_count": 17,
+          "media_count": 1681,
+          "tweet_count": 25307
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-08-30T14:37:08.000Z",
+        "description": "Lang:中文/English/日本語. Pronouns: hell/shell/troll/🚁. 資本邪悪魔導士(Capital Evil Wizard). #東方project が大好き. Focusing on fanarts and fangames and learning #Blender",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 81,
+                "tag": "東方project"
+              },
+              {
+                "end": 152,
+                "start": 144,
+                "tag": "Blender"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/member.php?id=4528621",
+                "start": 0,
+                "url": "https://t.co/MhZTS4FhSg"
+              }
+            ]
+          }
+        },
+        "id": "3393500532",
+        "is_identity_verified": false,
+        "location": "Switzerland",
+        "most_recent_tweet_id": "2122368418016071807",
+        "name": "風島文_unqualified_fact-unchecker@🅲🅴🆁🅼/🅸🅵🅵🅵",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1265026706919882755/-8JQEd96_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 2235,
+          "like_count": 24835,
+          "listed_count": 9,
+          "media_count": 40,
+          "tweet_count": 25289
+        },
+        "url": "https://t.co/MhZTS4FhSg",
+        "username": "Kazeshima_Aya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

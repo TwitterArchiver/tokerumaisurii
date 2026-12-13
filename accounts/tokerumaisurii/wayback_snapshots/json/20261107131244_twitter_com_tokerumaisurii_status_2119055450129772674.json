@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2119038128908640435",
+    "created_at": "2026-11-07T13:12:44.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:12:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119055450129772674"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1800635569711755264",
+          "start": 0,
+          "username": "PardofelisSdog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119055450129772674",
+    "in_reply_to_user_id": "1800635569711755264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119038128908640435",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PardofelisSdog 还有我们老枪的事？"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 84250,
+        "height": 720,
+        "media_key": "13_2119037387800256512",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119037387800256512/img/UsdJUQV6gGm5OMcg.jpg",
+        "public_metrics": {
+          "view_count": 1079
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119037387800256512/vid/avc1/512x270/uzcvOqOEbmCThDRS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119037387800256512/vid/avc1/682x360/dZTuYrNgdy4r6zCp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119037387800256512/vid/avc1/1366x720/kuObmE_ikYNcLmRA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119037387800256512/pl/eJKTaDDl3M8ht31t.m3u8"
+          }
+        ],
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2119038128908640435",
+        "created_at": "2026-11-07T13:12:44.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119055450129772674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1800635569711755264",
+              "start": 0,
+              "username": "PardofelisSdog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119055450129772674",
+        "in_reply_to_user_id": "1800635569711755264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119038128908640435",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PardofelisSdog 还有我们老枪的事？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119037387800256512"
+          ]
+        },
+        "author_id": "1800635569711755264",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418275363914862596",
+              "name": "Patreon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418275363914862596",
+              "name": "Patreon"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2119038128908640435",
+        "created_at": "2026-11-07T12:03:54.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:03:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119038128908640435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Get more from SFokayu on Patreon. Make R18 animation and ASMR&VMD motion. Support SFokayu and get exclusive access to their work.",
+              "display_url": "patreon.com/SFokayu",
+              "end": 135,
+              "expanded_url": "https://patreon.com/SFokayu",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119038179957424128/mgZnZnl_?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119038179957424128/mgZnZnl_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 112,
+              "status": 200,
+              "title": "SFokayu — Make R18 animation and ASMR&VMD motion",
+              "unwound_url": "https://www.patreon.com/cw/SFokayu",
+              "url": "https://t.co/UWDjkTPDgI"
+            },
+            {
+              "display_url": "fansky.co/SFcongee",
+              "end": 174,
+              "expanded_url": "https://www.fansky.co/SFcongee",
+              "start": 151,
+              "status": 200,
+              "unwound_url": "https://www.fansky.co/auth/login?redirect=%2FSFcongee",
+              "url": "https://t.co/VQ4eReE3O0"
+            },
+            {
+              "display_url": "pic.x.com/WgrHt8x3Hf",
+              "end": 198,
+              "expanded_url": "https://x.com/PardofelisSdog/status/2119038128908640435/video/1",
+              "media_key": "13_2119037387800256512",
+              "start": 175,
+              "url": "https://t.co/WgrHt8x3Hf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119038128908640435",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119037387800256512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 254,
+                "start": 248,
+                "tag": "HK416"
+              },
+              {
+                "end": 262,
+                "start": 255,
+                "tag": "klukai"
+              },
+              {
+                "end": 279,
+                "start": 263,
+                "tag": "GirlsFrontline2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "patreon.com/SFokayu",
+                "end": 135,
+                "expanded_url": "https://patreon.com/SFokayu",
+                "start": 112,
+                "url": "https://t.co/IBG4KUgbTt"
+              },
+              {
+                "display_url": "fansky.co/SFcongee",
+                "end": 174,
+                "expanded_url": "https://www.fansky.co/SFcongee",
+                "start": 151,
+                "url": "https://t.co/nqup5eBNen"
+              },
+              {
+                "display_url": "sfcongee.fanbox.cc",
+                "end": 205,
+                "expanded_url": "https://sfcongee.fanbox.cc/",
+                "start": 182,
+                "url": "https://t.co/YhAimXn1MG"
+              },
+              {
+                "display_url": "discord.gg/TjF8qf3Nej",
+                "end": 247,
+                "expanded_url": "https://discord.gg/TjF8qf3Nej",
+                "start": 224,
+                "url": "https://t.co/ywLJRXq78n"
+              }
+            ]
+          },
+          "text": "用聖槍猛猛Faker可露凱的Bin好舒服啊XD\n去年有期视频也起了這種逆天標題 (笑）但今年真的要faker vs bin了（確信 IG衝衝衝 BLG衝衝衝衝！第一人稱版本請贊助獲取喵 \n希望大家衝的愉快 \nPatreon：https://t.co/IBG4KUgbTt\nFansky（大陸粉絲請a）：https://t.co/nqup5eBNen\nFANBOX：https://t.co/YhAimXn1MG\nDiscord（粉絲群/客製化請）：https://t.co/ywLJRXq78n\n#HK416 #klukai #GirlsFrontline2"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 2626,
+          "like_count": 169,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "用聖槍猛猛Faker可露凱的Bin好舒服啊XD\n去年有期视频也起了這種逆天標題 (笑）但今年真的要faker vs bin了（確信 IG衝衝衝 BLG衝衝衝衝！第一人稱版本請贊助獲取喵 \n希望大家衝的愉快 \nPatreon：https://t.co/UWDjkTPDgI\nFansky（大陸粉絲請a）：https://t.co/VQ4eReE3O0 https://t.co/WgrHt8x3Hf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119055450129772674",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4592,
+          "following_count": 369,
+          "like_count": 144111,
+          "listed_count": 17,
+          "media_count": 1664,
+          "tweet_count": 25093
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T21:06:15.000Z",
+        "description": "Make R18 anime video&ASMR  All character18+\n定制请查看Discord!\n紅P:https://t.co/b1rdABswZ2\nFANBOX:https://t.co/odK5nYJfnW\n(墙内请)：https://t.co/afR1vGmvJF",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "patreon.com/SFokayu",
+                "end": 84,
+                "expanded_url": "http://www.patreon.com/SFokayu",
+                "start": 61,
+                "url": "https://t.co/b1rdABswZ2"
+              },
+              {
+                "display_url": "sfcongee.fanbox.cc",
+                "end": 115,
+                "expanded_url": "http://sfcongee.fanbox.cc",
+                "start": 92,
+                "url": "https://t.co/odK5nYJfnW"
+              },
+              {
+                "display_url": "fansky.co/SFcongee",
+                "end": 145,
+                "expanded_url": "https://fansky.co/SFcongee",
+                "start": 122,
+                "url": "https://t.co/afR1vGmvJF"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.com/invite/2Abh773…",
+                "end": 23,
+                "expanded_url": "https://discord.com/invite/2Abh773cnz",
+                "start": 0,
+                "url": "https://t.co/BNi3ZbCqmz"
+              }
+            ]
+          }
+        },
+        "id": "1800635569711755264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119050851876774236",
+        "name": "SFcongee",
+        "pinned_tweet_id": "2115122368402350082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800635569711755264/1732819737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800637070945435648/IYd3ICYS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34022,
+          "following_count": 25,
+          "like_count": 110,
+          "listed_count": 95,
+          "media_count": 113,
+          "tweet_count": 161
+        },
+        "url": "https://t.co/BNi3ZbCqmz",
+        "username": "PardofelisSdog",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

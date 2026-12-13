@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2125424254628032729",
+    "created_at": "2026-11-25T05:25:45.000Z",
+    "display_text_range": [
+      14,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:25:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125460913113165863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1427141496407420929",
+          "start": 0,
+          "username": "__soragoto__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125460913113165863",
+    "in_reply_to_user_id": "1427141496407420929",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125460310211617164",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@__soragoto__ 我去，我还以为那样就可以天衣无缝的😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2125424254628032729",
+        "created_at": "2026-11-25T05:25:45.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125460913113165863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1427141496407420929",
+              "start": 0,
+              "username": "__soragoto__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125460913113165863",
+        "in_reply_to_user_id": "1427141496407420929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125460310211617164",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__soragoto__ 我去，我还以为那样就可以天衣无缝的😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1427141496407420929",
+        "conversation_id": "2125424254628032729",
+        "created_at": "2026-11-25T05:23:21.000Z",
+        "display_text_range": [
+          16,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:23:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125460310211617164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ],
+          "urls": [
+            {
+              "description": "为了解决此问题，Keymaster 在 Android 7.0 (Keymaster 2) 中引入了 密钥认证，在 Android 8.0 (Keymaster 3) 中引入了 ID 认证。 注意：为了支持 Keymaster 3 从旧式 C 结构 HAL 转换到根据新的 HIDL（硬件接口定义语言）定义生成的 C++ HAL 接口，Android 8.0 中的标记名称和方法名称有变。如同所有其他 keymaster 枚举一样，标记现在被定义为 C++ 域化 (scoped) 枚举。例如，标记的前缀从之前的 KM_TAG_ 改为现在的 Tag::，而方法采用的是驼峰命名法。除非另有指定，否则以下示例均使用 Keymaster 3 术语。 为了支持密钥认证，Android 7.0 为 HAL 引入了一系列标记、类型和方法。 认证证书是标准的 X.509 证书，具有可选的认证扩展，其中包含对经过认证的密钥的描述。证书采用经过认证的 认证密钥 进行签名。认证密钥使用的算法可能与要认证的密钥使用的算法不同。 subject CN = \"Android Keystore Key\"（固定值：所有证书上的值都相同）",
+              "display_url": "source.android.com/docs/security/…",
+              "end": 98,
+              "expanded_url": "https://source.android.com/docs/security/features/keystore/attestation?hl=zh-cn",
+              "start": 75,
+              "status": 200,
+              "title": "密钥认证和 ID 认证  |  Android Open Source Project",
+              "unwound_url": "https://source.android.com/docs/security/features/keystore/attestation?hl=zh-cn",
+              "url": "https://t.co/Lq0Ech1mYX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125460310211617164",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125459423766221194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 如果只是这样，不搞什么偷天换日的小把戏\n你的 VerifiedBootState 会是 YELLOW，这里是官方文档\nhttps://t.co/Lq0Ech1mYX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125460913113165863",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4550,
+          "following_count": 277,
+          "like_count": 148466,
+          "listed_count": 18,
+          "media_count": 1714,
+          "tweet_count": 25676
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-16T05:34:01.000Z",
+        "description": "在尝试写些小段子/如果你有什么装逼小故事或者技术冷知识，或许你可以投稿给我，当然如果你仅仅是想发个邮件过来聊聊也可以 soragoto@soragoto.io",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "soragoto.io",
+                "end": 23,
+                "expanded_url": "https://soragoto.io/",
+                "start": 0,
+                "url": "https://t.co/gaCiutX5TW"
+              }
+            ]
+          }
+        },
+        "id": "1427141496407420929",
+        "is_identity_verified": false,
+        "location": "1km",
+        "most_recent_tweet_id": "2125460840900121048",
+        "name": "空言",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1427141496407420929/1696514814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1427144661861158914/qtfZPSXk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6463,
+          "following_count": 428,
+          "like_count": 1664,
+          "listed_count": 21,
+          "media_count": 357,
+          "tweet_count": 7500
+        },
+        "url": "https://t.co/gaCiutX5TW",
+        "username": "__soragoto__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

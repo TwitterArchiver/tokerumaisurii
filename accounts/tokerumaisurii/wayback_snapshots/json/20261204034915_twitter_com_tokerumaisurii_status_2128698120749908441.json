@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128687132860670127",
+    "created_at": "2026-12-04T03:49:15.000Z",
+    "display_text_range": [
+      9,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T04:49:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128698120749908441"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2044543772415942656",
+          "start": 0,
+          "username": "roitium"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128698120749908441",
+    "in_reply_to_user_id": "2044543772415942656",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {},
+      "text": "发现经历分手后，我对女女复杂关系性的理解达到了前所未有的高度。\n\n我将重新品鉴包括但不限于《プリズム△▽リズム》（纱露朵与咪璐库的小猫魔法少女奇幻旅行）、《Xaleid◆scopiX》与《Ref:rain (for 7th Heaven)》（Acid拯救一度化作Prism的Liz随后和她一起穿越七重门与世界并紧紧拥抱的故事）、《ツムギボシ》（拉兹、戚风、纱露朵三小只在夜空站台等候宇宙列车时对着流星许下心愿并约定再度相聚的故事）、《Magical Flavor》（依然是Cafe MiLK三小只的咖啡店初开业与怀揣心意温暖顾客的毛绒绒日常）、《Oshama Scramble!》与《QZKago Requiem》（小白猫咪璐库向往着大姐姐黑猫夏玛而努力和过程中的一些慌慌张张跌跌撞撞的可爱小故事）等作品。\n\n什么分手？本质上是我成为百合之神路上的垫脚石罢了。。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128692169913532556",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@roitium 发现经历分手后，我对女女复杂关系性的理解达到了前所未有的高度。\n\n我将重新品鉴包括但不限于《プリズム△▽リズム》（纱露朵与咪璐库的小猫魔法少女奇幻旅行）、《Xaleid◆scopiX》与《Ref:rain (for 7th"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128692169913532556].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2128692169913532556",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2128692169913532556"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128687132860670127",
+        "created_at": "2026-12-04T03:49:15.000Z",
+        "display_text_range": [
+          9,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:49:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128698120749908441"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2044543772415942656",
+              "start": 0,
+              "username": "roitium"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128698120749908441",
+        "in_reply_to_user_id": "2044543772415942656",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "发现经历分手后，我对女女复杂关系性的理解达到了前所未有的高度。\n\n我将重新品鉴包括但不限于《プリズム△▽リズム》（纱露朵与咪璐库的小猫魔法少女奇幻旅行）、《Xaleid◆scopiX》与《Ref:rain (for 7th Heaven)》（Acid拯救一度化作Prism的Liz随后和她一起穿越七重门与世界并紧紧拥抱的故事）、《ツムギボシ》（拉兹、戚风、纱露朵三小只在夜空站台等候宇宙列车时对着流星许下心愿并约定再度相聚的故事）、《Magical Flavor》（依然是Cafe MiLK三小只的咖啡店初开业与怀揣心意温暖顾客的毛绒绒日常）、《Oshama Scramble!》与《QZKago Requiem》（小白猫咪璐库向往着大姐姐黑猫夏玛而努力和过程中的一些慌慌张张跌跌撞撞的可爱小故事）等作品。\n\n什么分手？本质上是我成为百合之神路上的垫脚石罢了。。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128692169913532556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@roitium 发现经历分手后，我对女女复杂关系性的理解达到了前所未有的高度。\n\n我将重新品鉴包括但不限于《プリズム△▽リズム》（纱露朵与咪璐库的小猫魔法少女奇幻旅行）、《Xaleid◆scopiX》与《Ref:rain (for 7th"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128698120749908441",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4626,
+          "following_count": 282,
+          "like_count": 150638,
+          "listed_count": 16,
+          "media_count": 1739,
+          "tweet_count": 25982
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T22:30:05.000Z",
+        "description": "哈气中，勿扰，，，\n\n请随意申请关注，但我可能不会通过： ）\n互关基本都会通过的说（）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "roitium.com",
+                "end": 23,
+                "expanded_url": "http://roitium.com",
+                "start": 0,
+                "url": "https://t.co/C3MRHRZ4ma"
+              }
+            ]
+          }
+        },
+        "id": "2044543772415942656",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2045751888445145398",
+        "name": "roitium",
+        "pinned_tweet_id": "2045801266174111830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044543772415942656/1776579947",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121529170656366592/c8og8hUO_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 101,
+          "following_count": 57,
+          "like_count": 1712,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 1682
+        },
+        "url": "https://t.co/C3MRHRZ4ma",
+        "username": "roitium",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

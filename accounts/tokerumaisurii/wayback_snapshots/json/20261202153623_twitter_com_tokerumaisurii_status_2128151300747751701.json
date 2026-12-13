@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128123668836528129"
+      ],
+      "media_source_tweet_id": [
+        "2128124082273374332"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128151300747751701",
+    "created_at": "2026-12-02T15:36:23.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:36:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128151300747751701"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 21,
+          "tag": "maimai"
+        },
+        {
+          "end": 34,
+          "start": 29,
+          "tag": "オンゲキ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2039323868280635392",
+          "start": 3,
+          "username": "momi_oxo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/W9QCwlB70I",
+          "end": 58,
+          "expanded_url": "https://x.com/momi_oxo/status/2128124082273374332/video/1",
+          "media_key": "13_2128123668836528129",
+          "start": 35,
+          "url": "https://t.co/W9QCwlB70I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128151300747751701",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2128123668836528129"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128124082273374332",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @momi_oxo: もーぐもーぐ\n#maimai #オンゲキ https://t.co/W9QCwlB70I"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 186168,
+        "height": 1280,
+        "media_key": "13_2128123668836528129",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128123668836528129/img/8BiN-XjVhZUCIRWL.jpg",
+        "public_metrics": {
+          "view_count": 680
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128123668836528129/vid/avc1/320x568/r71duhSGO4NmsA81.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128123668836528129/vid/avc1/480x852/qiraEzlhqT0EQv63.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128123668836528129/vid/avc1/720x1280/XKmWlwZXmLcniO3g.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128123668836528129/pl/aVqQHIxSRtJekJ_d.m3u8?v=752"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128123668836528129"
+          ],
+          "media_source_tweet_id": [
+            "2128124082273374332"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128151300747751701",
+        "created_at": "2026-12-02T15:36:23.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:36:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128151300747751701"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 21,
+              "tag": "maimai"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "オンゲキ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2039323868280635392",
+              "start": 3,
+              "username": "momi_oxo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/W9QCwlB70I",
+              "end": 58,
+              "expanded_url": "https://x.com/momi_oxo/status/2128124082273374332/video/1",
+              "media_key": "13_2128123668836528129",
+              "start": 35,
+              "url": "https://t.co/W9QCwlB70I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128151300747751701",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128123668836528129"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128124082273374332",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @momi_oxo: もーぐもーぐ\n#maimai #オンゲキ https://t.co/W9QCwlB70I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128123668836528129"
+          ]
+        },
+        "author_id": "2039323868280635392",
+        "conversation_id": "2128124082273374332",
+        "created_at": "2026-12-02T13:48:14.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T14:48:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128124082273374332"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 7,
+              "tag": "maimai"
+            },
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "オンゲキ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/W9QCwlB70I",
+              "end": 44,
+              "expanded_url": "https://x.com/momi_oxo/status/2128124082273374332/video/1",
+              "media_key": "13_2128123668836528129",
+              "start": 21,
+              "url": "https://t.co/W9QCwlB70I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128124082273374332",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128123668836528129"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 2006,
+          "like_count": 104,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "もーぐもーぐ\n#maimai #オンゲキ https://t.co/W9QCwlB70I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128151300747751701",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4604,
+          "following_count": 280,
+          "like_count": 150181,
+          "listed_count": 16,
+          "media_count": 1735,
+          "tweet_count": 25925
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T12:48:02.000Z",
+        "description": "不要搬运我的图片到别的地方",
+        "id": "2039323868280635392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128124082273374332",
+        "name": "兎侑",
+        "pinned_tweet_id": "2060040447364612478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039323868280635392/1775110992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128013991935107072/iHhPZhPB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2066,
+          "following_count": 27,
+          "like_count": 242,
+          "listed_count": 2,
+          "media_count": 65,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "momi_oxo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596731871232",
+          "name": "Banking - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596807368705",
+          "name": "Credit Cards - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026325474",
+          "name": "American Express "
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10040539342",
+          "name": "CIBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      }
+    ],
+    "conversation_id": "2129700625311289646",
+    "created_at": "2026-12-11T20:29:35.000Z",
+    "display_text_range": [
+      25,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T21:29:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131486577679278234"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1975953775518191616",
+          "start": 0,
+          "username": "Misaka1057"
+        },
+        {
+          "end": 24,
+          "id": "1219513443079745537",
+          "start": 12,
+          "username": "kottory7202"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131486577679278234",
+    "in_reply_to_user_id": "1975953775518191616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131476996387668131",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Misaka1057 @kottory7202 温哥华Amex拒收率和仅收现金率高得吓人，我感觉适合弄张好的WEMC/VIP惩罚卡（\n如果VIP的话基本上就是CIBC/TD Aeroplan了，或者WealthSimple，WEMC倒是好多但性质基本都是cashback感觉？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596731871232",
+              "name": "Banking - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325474",
+              "name": "American Express "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040539342",
+              "name": "CIBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          }
+        ],
+        "conversation_id": "2129700625311289646",
+        "created_at": "2026-12-11T20:29:35.000Z",
+        "display_text_range": [
+          25,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:29:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131486577679278234"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1975953775518191616",
+              "start": 0,
+              "username": "Misaka1057"
+            },
+            {
+              "end": 24,
+              "id": "1219513443079745537",
+              "start": 12,
+              "username": "kottory7202"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131486577679278234",
+        "in_reply_to_user_id": "1975953775518191616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131476996387668131",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Misaka1057 @kottory7202 温哥华Amex拒收率和仅收现金率高得吓人，我感觉适合弄张好的WEMC/VIP惩罚卡（\n如果VIP的话基本上就是CIBC/TD Aeroplan了，或者WealthSimple，WEMC倒是好多但性质基本都是cashback感觉？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1975953775518191616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325474",
+              "name": "American Express "
+            }
+          }
+        ],
+        "conversation_id": "2129700625311289646",
+        "created_at": "2026-12-11T19:51:31.000Z",
+        "display_text_range": [
+          13,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T20:51:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131476996387668131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1219513443079745537",
+              "start": 0,
+              "username": "kottory7202"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131476996387668131",
+        "in_reply_to_user_id": "1219513443079745537",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131475724137808180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kottory7202 🤔温哥华这边amex感觉也不太好使 那还是cashback吧 除非换日本中转票"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "魔法和奇迹都是存在的，兔耳朵的小虚空可以飘在半空中",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131486577679278234",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4725,
+          "following_count": 288,
+          "like_count": 153259,
+          "listed_count": 15,
+          "media_count": 1770,
+          "tweet_count": 26364
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-08T15:57:57.000Z",
+        "description": "MtF/🇨🇦🇹🇼🇺🇦🇮🇱/闺蜜🍋 @tongzikin /MV33/YT22/Bayern/Admin @projtransworld /Director @kamabokongo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 17,
+                "username": "tongzikin"
+              },
+              {
+                "end": 67,
+                "start": 52,
+                "username": "projtransworld"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "kamabokongo"
+              }
+            ]
+          }
+        },
+        "id": "1975953775518191616",
+        "is_identity_verified": false,
+        "location": "Vancouver, British Columbia",
+        "most_recent_tweet_id": "2131484978160738669",
+        "name": "Misaka10057🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038023045109993472/-WeG2VPp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 474,
+          "following_count": 813,
+          "like_count": 43587,
+          "listed_count": 6,
+          "media_count": 140,
+          "tweet_count": 1449
+        },
+        "url": "",
+        "username": "Misaka1057",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-21T06:54:05.000Z",
+        "description": "Software Engineer@Microsoft🇨🇦 / 重度拖延症 / 前铲屎官🐱 / NJU / 前 OIer",
+        "id": "1219513443079745537",
+        "is_identity_verified": false,
+        "location": "Vancouver BC, Canada",
+        "most_recent_tweet_id": "2131482558710051032",
+        "name": "Kottory7202",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1219513443079745537/1608044949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001147441689845766/MO4fcX8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 143,
+          "like_count": 74826,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 874
+        },
+        "url": "",
+        "username": "kottory7202",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

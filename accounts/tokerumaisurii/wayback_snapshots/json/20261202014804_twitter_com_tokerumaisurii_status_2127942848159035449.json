@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2127683098028757385",
+    "created_at": "2026-12-02T01:48:04.000Z",
+    "display_text_range": [
+      14,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T02:48:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127942848159035449"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "886285849989701632",
+          "start": 0,
+          "username": "No1Cute_Anzu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127942848159035449",
+    "in_reply_to_user_id": "886285849989701632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127683098028757385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@No1Cute_Anzu 我草除了薯ki我没一个认出来的（可能看中文名能多有点印象"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127683098028757385].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2127683098028757385",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2127683098028757385"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2127683098028757385",
+        "created_at": "2026-12-02T01:48:04.000Z",
+        "display_text_range": [
+          14,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:48:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127942848159035449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "886285849989701632",
+              "start": 0,
+              "username": "No1Cute_Anzu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127942848159035449",
+        "in_reply_to_user_id": "886285849989701632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127683098028757385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@No1Cute_Anzu 我草除了薯ki我没一个认出来的（可能看中文名能多有点印象"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127942848159035449",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4589,
+          "following_count": 279,
+          "like_count": 150090,
+          "listed_count": 16,
+          "media_count": 1733,
+          "tweet_count": 25905
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-15T18:06:27.000Z",
+        "description": "自称•一流杏学研究员",
+        "id": "886285849989701632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2052563953381974462",
+        "name": "メルカトル",
+        "pinned_tweet_id": "1472259750796869633",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/886285849989701632/1655748646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1244699197447626757/iQQqFZr2_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 227,
+          "like_count": 9858,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5008
+        },
+        "url": "",
+        "username": "No1Cute_Anzu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2121958983930163268",
+    "created_at": "2026-11-16T17:50:50.000Z",
+    "display_text_range": [
+      10,
+      166
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T18:50:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122386930759307328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1479100058",
+          "start": 0,
+          "username": "bojie_li"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122386930759307328",
+    "in_reply_to_user_id": "1479100058",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121958983930163268",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bojie_li Headless别说反机器人策略过不过得去了，就连基本的浏览器功能上都可能有差，有的判定不会画屏幕上就不渲染的，有的前台后台/自动化非自动化线程用不同图形引擎渲染且得到不同效果的……如果我做浏览器扩展让agent用纯无头浏览器开发，每个月多写10个bug或者写不出来都可能，更何况personal agent……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2121958983930163268",
+        "created_at": "2026-11-16T17:50:50.000Z",
+        "display_text_range": [
+          10,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:50:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122386930759307328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1479100058",
+              "start": 0,
+              "username": "bojie_li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122386930759307328",
+        "in_reply_to_user_id": "1479100058",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121958983930163268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bojie_li Headless别说反机器人策略过不过得去了，就连基本的浏览器功能上都可能有差，有的判定不会画屏幕上就不渲染的，有的前台后台/自动化非自动化线程用不同图形引擎渲染且得到不同效果的……如果我做浏览器扩展让agent用纯无头浏览器开发，每个月多写10个bug或者写不出来都可能，更何况personal agent……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479100058",
+        "conversation_id": "2121958983930163268",
+        "created_at": "2026-11-15T13:30:20.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121958983930163268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wangzan101/sta…",
+              "end": 173,
+              "expanded_url": "https://twitter.com/wangzan101/status/2121875732733259986",
+              "start": 150,
+              "url": "https://t.co/DNRD9LQWtU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121958983930163268",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "不知道为什么这些 personal agent 一个个都给每个用户分了个虚拟机沙盒，一个云端沙盒一个月几十美金的成本。\n\n有人跟我说，不用虚拟机做沙盒，agent 在哪运行？浏览器怎么访问网页？用户上传的文件放到哪？agent 怎么执行 skill 里面的命令？agent 生成的代码怎么安全执行？\n\n我瞬间感觉这么多年的系统都白做了。我做第一个 agent 的时候，一个基本假设就是一个 Go 服务里面支持多个并发用户，从来没想过一个用户能独占一个进程，更没想到有些 agent 竟然敢把 API key 放在沙盒里面。\n\n浏览器我只用过无头浏览器，没想过用虚拟机这么奢侈的东西。用户上传的文件我只能想到 GCS 或者 Google Drive 这样的虚拟文件系统，没想到其他 agent 搞了个真的文件系统。\n\n最近我用 Claude Code，一个 session 跑了几天之后 agent 就占了 5GB 的物理内存，经常 CPU 占用 100%，有时候还会卡死。\n\n这些兄弟们大概是把 OpenClaw 或者 Codex 或者 Deepseek Harness 换了个壳子，装进虚拟机，就算是 personal agent 了。\n\n只能说是做 LLM 和 agent 的兄弟们都太有钱了，动不动几百万年薪，不像我们做系统的整天为了几微秒延迟、几 KB 内存天天扣扣搜搜的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 272,
+          "impression_count": 39417,
+          "like_count": 338,
+          "quote_count": 7,
+          "reply_count": 60,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121875732733259986",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不知道为什么这些 personal agent 一个个都给每个用户分了个虚拟机沙盒，一个云端沙盒一个月几十美金的成本。\n\n有人跟我说，不用虚拟机做沙盒，agent 在哪运行？浏览器怎么访问网页？用户上传的文件放到哪？agent 怎么执行 skill 里面的命令？agent 生成的代码怎么安全执行？ https://t.co/DNRD9LQWtU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122386930759307328",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4619,
+          "following_count": 370,
+          "like_count": 145850,
+          "listed_count": 17,
+          "media_count": 1683,
+          "tweet_count": 25311
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:31:22.000Z",
+        "description": "Independent Researcher. Interactive Agent Systems.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "01.me",
+                "end": 23,
+                "expanded_url": "https://01.me/",
+                "start": 0,
+                "url": "https://t.co/9bsINBihkL"
+              }
+            ]
+          }
+        },
+        "id": "1479100058",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122190544717930573",
+        "name": "Bojie Li",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479100058/1696192511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/819210652564615168/NNNeTcef_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16302,
+          "following_count": 873,
+          "like_count": 2307,
+          "listed_count": 121,
+          "media_count": 104,
+          "tweet_count": 607
+        },
+        "url": "https://t.co/9bsINBihkL",
+        "username": "bojie_li",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2129861244756934925",
+    "created_at": "2026-12-07T16:09:27.000Z",
+    "display_text_range": [
+      23,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T17:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129971560832434231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2044543772415942656",
+          "start": 0,
+          "username": "roitium"
+        },
+        {
+          "end": 22,
+          "id": "1597605170502062080",
+          "start": 9,
+          "username": "Ayanami_rin0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129971560832434231",
+    "in_reply_to_user_id": "2044543772415942656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129961357189820596",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@roitium @Ayanami_rin0 你是好宝宝！"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2129961357189820596].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2129961357189820596",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2129961357189820596"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2129861244756934925",
+        "created_at": "2026-12-07T16:09:27.000Z",
+        "display_text_range": [
+          23,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T17:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129971560832434231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2044543772415942656",
+              "start": 0,
+              "username": "roitium"
+            },
+            {
+              "end": 22,
+              "id": "1597605170502062080",
+              "start": 9,
+              "username": "Ayanami_rin0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129971560832434231",
+        "in_reply_to_user_id": "2044543772415942656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129961357189820596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@roitium @Ayanami_rin0 你是好宝宝！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "魔法和奇迹都是存在的，兔耳朵的小虚空可以飘在半空中",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129971560832434231",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4659,
+          "following_count": 284,
+          "like_count": 151581,
+          "listed_count": 16,
+          "media_count": 1753,
+          "tweet_count": 26144
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T22:30:05.000Z",
+        "description": "哈气中，勿扰，，，\n\n请随意申请关注，但我可能不会通过： ）\n互关基本都会通过的说（）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "roitium.com",
+                "end": 23,
+                "expanded_url": "http://roitium.com",
+                "start": 0,
+                "url": "https://t.co/C3MRHRZ4ma"
+              }
+            ]
+          }
+        },
+        "id": "2044543772415942656",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2045751888445145398",
+        "name": "roitium",
+        "pinned_tweet_id": "2045801266174111830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044543772415942656/1776579947",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121529170656366592/c8og8hUO_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 57,
+          "like_count": 1757,
+          "listed_count": 0,
+          "media_count": 152,
+          "tweet_count": 1729
+        },
+        "url": "https://t.co/C3MRHRZ4ma",
+        "username": "roitium",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-29T14:55:41.000Z",
+        "description": "超绝可爱牢绫🌸某996研发社畜(♯｀∧´)\n只管开心,无需正常\n 断桥是否下过雪🫖糊满腻子的垃圾场于美丽的新世界🍨喜欢吃杨梅冰粉雪绵豆沙和马桶盖子 \n世界上最幸福的人----逃生🍸月隐避难所：@Ripplynn_0721",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 96,
+                "username": "Ripplynn_0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ayanami_rin0",
+                "end": 23,
+                "expanded_url": "https://t.me/ayanami_rin0",
+                "start": 0,
+                "url": "https://t.co/86reuhECxL"
+              }
+            ]
+          }
+        },
+        "id": "1597605170502062080",
+        "is_identity_verified": false,
+        "location": "美丽而纯洁无瑕的少女总有一些小秘密，不是吗？",
+        "most_recent_tweet_id": "2129971357886877980",
+        "name": "涟漪aynm🌊",
+        "pinned_tweet_id": "2061116133726716255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597605170502062080/1743792315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129245083656716290/kAQtdcEt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6270,
+          "following_count": 1252,
+          "like_count": 24295,
+          "listed_count": 19,
+          "media_count": 2102,
+          "tweet_count": 16345
+        },
+        "url": "https://t.co/86reuhECxL",
+        "username": "Ayanami_rin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

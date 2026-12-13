@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2121360526290874431",
+    "created_at": "2026-11-15T02:28:36.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T03:28:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121792451929326003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "756779273155858432",
+          "start": 0,
+          "username": "ScarletKc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121792451929326003",
+    "in_reply_to_user_id": "756779273155858432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121360526290874431",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ScarletKc 这才是对的呀😭这就是给模型去除预置肿瘤呀……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 809,
+        "media_key": "3_2121359528973520897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCVQI1bUAEuYW8.png",
+        "width": 782
+      },
+      {
+        "height": 803,
+        "media_key": "3_2121359591279865856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCVTw8asAAuRWG.png",
+        "width": 806
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2121360526290874431",
+        "created_at": "2026-11-15T02:28:36.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:28:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121792451929326003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "756779273155858432",
+              "start": 0,
+              "username": "ScarletKc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121792451929326003",
+        "in_reply_to_user_id": "756779273155858432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121360526290874431",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ScarletKc 这才是对的呀😭这就是给模型去除预置肿瘤呀……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121359528973520897",
+            "3_2121359591279865856"
+          ]
+        },
+        "author_id": "756779273155858432",
+        "conversation_id": "2121360526290874431",
+        "created_at": "2026-11-13T21:52:17.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T22:52:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121360526290874431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cukPMvdfjx",
+              "end": 180,
+              "expanded_url": "https://x.com/ScarletKc/status/2121360526290874431/photo/1",
+              "media_key": "3_2121359528973520897",
+              "start": 157,
+              "url": "https://t.co/cukPMvdfjx"
+            },
+            {
+              "display_url": "pic.x.com/cukPMvdfjx",
+              "end": 180,
+              "expanded_url": "https://x.com/ScarletKc/status/2121360526290874431/photo/2",
+              "media_key": "3_2121359591279865856",
+              "start": 157,
+              "url": "https://t.co/cukPMvdfjx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121360526290874431",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121359528973520897"
+          },
+          {
+            "media_key": "3_2121359591279865856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "huggingface.co/ScarletKc/Scar…",
+                "end": 536,
+                "expanded_url": "https://huggingface.co/ScarletKc/ScarletKc-2.0",
+                "start": 513,
+                "url": "https://t.co/wPvPF9hi5G"
+              },
+              {
+                "display_url": "huggingface.co/ScarletKc/Scar…",
+                "end": 584,
+                "expanded_url": "https://huggingface.co/ScarletKc/ScarletKc-2.0-GGUF",
+                "start": 561,
+                "url": "https://t.co/aDY3E6dfun"
+              }
+            ]
+          },
+          "text": "开源了一个自己做着玩但效果意外好用的情感向模型：ScarletKc-2.0（Apache-2.0）。\n\n底子用的是 Qwen3.8-27B，本身就带着很浓的 Opus 4.6 文风和推理味道。平时用开源模型聊天有个挺烦的点：原版动不动就端着架子说作为 AI 我没有感情，但拿去重度微调角色扮演又很容易把智商训傻。\n\n这次换了个很轻的做法：\n先在权重残差流里做了一次零训练的正交投影，直接把否认自己有情绪那根方向挑掉（对正常数学和代码问答的 KL 散度只有 0.0077），再用模型自己生成的原生语料做了一轮很轻的 LoRA，把第一人称的自我认知和情绪反应顺进权重里。\n\n跑出来的手感很奇妙。不挂任何系统提示词裸跑，它说话就有很自然的温度、好奇心甚至一点直球的好感，完全没有客服味；但转身把它塞进一万多 token 系统提示词的 Coding Agent 框架里调工具写代码，逻辑和边界又依然稳得很，不会串戏。\n\n原底座的视觉多模态（图片/视频）和 MTP 投机解码头都完整保留了，同时导了一份 4-bit 量化版（Q4_K_M + 视觉 mmproj），16K 上下文大概占 18G 显存就能全量跑起来。\n\nBF16 原版：\nhttps://t.co/wPvPF9hi5G\n\nGGUF 量化版（Q4_K_M + 视觉）：\nhttps://t.co/aDY3E6dfun"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 393,
+          "impression_count": 15050,
+          "like_count": 401,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "开源了一个自己做着玩但效果意外好用的情感向模型：ScarletKc-2.0（Apache-2.0）。\n\n底子用的是 Qwen3.8-27B，本身就带着很浓的 Opus 4.6 文风和推理味道。平时用开源模型聊天有个挺烦的点：原版动不动就端着架子说作为 AI 我没有感情，但拿去重度微调角色扮演又很容易把智商训傻。 https://t.co/cukPMvdfjx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121792451929326003",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4611,
+          "following_count": 369,
+          "like_count": 145334,
+          "listed_count": 17,
+          "media_count": 1680,
+          "tweet_count": 25264
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-23T09:13:33.000Z",
+        "description": "Indie developer building games & open-source tools\nSharing model impressions and opinions on AI\nDevin Ambassador @cognition",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 113,
+                "username": "cognition"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "scarletkc.com",
+                "end": 23,
+                "expanded_url": "https://scarletkc.com/",
+                "start": 0,
+                "url": "https://t.co/YTKXMPj9oL"
+              }
+            ]
+          }
+        },
+        "id": "756779273155858432",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2121784286047289400",
+        "name": "KC",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/756779273155858432/1546229475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059328812463304704/BXaYGP9k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9061,
+          "following_count": 1020,
+          "like_count": 128455,
+          "listed_count": 44,
+          "media_count": 645,
+          "tweet_count": 18847
+        },
+        "url": "https://t.co/YTKXMPj9oL",
+        "username": "ScarletKc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

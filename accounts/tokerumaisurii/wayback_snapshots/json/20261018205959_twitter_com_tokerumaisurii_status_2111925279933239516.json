@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2111747173755007385",
+    "created_at": "2026-10-18T20:59:59.000Z",
+    "display_text_range": [
+      24,
+      207
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T21:59:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111925279933239516"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1858763452732633090",
+          "start": 0,
+          "username": "DeepKlee"
+        },
+        {
+          "end": 23,
+          "id": "1468298719447887872",
+          "start": 10,
+          "username": "dviolettchan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111925279933239516",
+    "in_reply_to_user_id": "1858763452732633090",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111874838390567248",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DeepKlee @dviolettchan 主要是C++标准演进的速度太慢了，包管理生态又（可能因为缺乏统一稳定的ABI？）像死了一样，标准写好之后实现进入主流编译器又要时间，主流编译器被安装上终端机器又要时间，所以很难用上。而且虽然&lt;format&gt;和&lt;print&gt;都有了，但是P1729 Text Parsing（也就是&lt;scan&gt;）还没做好进标准，最早也是C++29了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2111747173755007385",
+        "created_at": "2026-10-18T20:59:59.000Z",
+        "display_text_range": [
+          24,
+          207
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T21:59:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111925279933239516"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1858763452732633090",
+              "start": 0,
+              "username": "DeepKlee"
+            },
+            {
+              "end": 23,
+              "id": "1468298719447887872",
+              "start": 10,
+              "username": "dviolettchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111925279933239516",
+        "in_reply_to_user_id": "1858763452732633090",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111874838390567248",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DeepKlee @dviolettchan 主要是C++标准演进的速度太慢了，包管理生态又（可能因为缺乏统一稳定的ABI？）像死了一样，标准写好之后实现进入主流编译器又要时间，主流编译器被安装上终端机器又要时间，所以很难用上。而且虽然&lt;format&gt;和&lt;print&gt;都有了，但是P1729 Text Parsing（也就是&lt;scan&gt;）还没做好进标准，最早也是C++29了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1858763452732633090",
+        "conversation_id": "2111747173755007385",
+        "created_at": "2026-10-18T17:39:32.000Z",
+        "display_text_range": [
+          14,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T18:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111874838390567248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1468298719447887872",
+              "start": 0,
+              "username": "dviolettchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111874838390567248",
+        "in_reply_to_user_id": "1468298719447887872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111870507180036188",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dviolettchan 我觉得是因为现在流行 &lt;format&gt; 吧？\n\n讲真，紫老师你要不去拿教职拯救一下学界吧😹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ maimai 15080 オンゲキ R:FA.1 16.851 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 124,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 101,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111925279933239516",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2106617527715684702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4530,
+          "following_count": 367,
+          "like_count": 140100,
+          "listed_count": 17,
+          "media_count": 1623,
+          "tweet_count": 24557
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-19T06:45:28.000Z",
+        "description": "Existential Warrior | Ojisan-Type Tech Otaku Loli (???) | High-Performance Bishoujo | Fallen Nasdaq Cultist | Esteemed ChatGPT Pro Subscriber | MoE LLM DeepKlee",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kleekawaii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kleekawaii",
+                "start": 0,
+                "url": "https://t.co/ut45lJxYcc"
+              }
+            ]
+          }
+        },
+        "id": "1858763452732633090",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111874838390567248",
+        "name": "Klee Kawaii",
+        "pinned_tweet_id": "2053826158186447103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858763452732633090/1789525531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106032450887688192/2CJ3kMHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2679,
+          "following_count": 251,
+          "like_count": 10243,
+          "listed_count": 21,
+          "media_count": 248,
+          "tweet_count": 6435
+        },
+        "url": "https://t.co/ut45lJxYcc",
+        "username": "DeepKlee",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-07T19:18:15.000Z",
+        "description": "悲剧的女主角 | 想要变得幸福 | 制服爱好者 | 北美菜校ECE PhD Candidate | 魏晋名士 | 期待更温柔的世界",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "thesecatsdonotexist.com",
+                "end": 23,
+                "expanded_url": "https://thesecatsdonotexist.com/",
+                "start": 0,
+                "url": "https://t.co/XxMPM0e5ee"
+              }
+            ]
+          }
+        },
+        "id": "1468298719447887872",
+        "is_identity_verified": false,
+        "location": "Ontario, Canada",
+        "most_recent_tweet_id": "2111922779671167477",
+        "name": "紫云",
+        "pinned_tweet_id": "2100541353390145678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468298719447887872/1765699357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999225008120340481/KS3I1fWx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6525,
+          "following_count": 567,
+          "like_count": 16851,
+          "listed_count": 20,
+          "media_count": 73,
+          "tweet_count": 6876
+        },
+        "url": "https://t.co/XxMPM0e5ee",
+        "username": "dviolettchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

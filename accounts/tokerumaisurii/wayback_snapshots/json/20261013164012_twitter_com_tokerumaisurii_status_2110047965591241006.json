@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110047961312813056",
+        "3_2110047961346371584"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      }
+    ],
+    "conversation_id": "2110047965591241006",
+    "created_at": "2026-10-13T16:40:12.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T17:40:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110047965591241006"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HLmfPD6gnC",
+          "end": 133,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+          "media_key": "3_2110047961312813056",
+          "start": 110,
+          "url": "https://t.co/HLmfPD6gnC"
+        },
+        {
+          "display_url": "pic.x.com/HLmfPD6gnC",
+          "end": 133,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+          "media_key": "3_2110047961346371584",
+          "start": 110,
+          "url": "https://t.co/HLmfPD6gnC"
+        },
+        {
+          "display_url": "x.com/tokerumaisurii…",
+          "end": 157,
+          "expanded_url": "https://twitter.com/tokerumaisurii/status/2104273781372174604",
+          "start": 134,
+          "url": "https://t.co/uYgzoBHo0f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110047965591241006",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110047961312813056"
+      },
+      {
+        "media_key": "3_2110047961346371584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104273781372174604",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "闲着做了点非功能性的变化，把系统默认字体换成了IBM Plex系，很优雅吧。\n简体中文主要用械黑GB（Frex Sans GB），缺字部分回退IBM Plex Sans SC，再缺回退自带的Noto Sans CJK。 https://t.co/HLmfPD6gnC https://t.co/uYgzoBHo0f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110047961312813056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhlcPkWYAAO3Qi.jpg",
+        "width": 927
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110047961346371584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhlcPsWcAAvWia.jpg",
+        "width": 926
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110047961312813056",
+            "3_2110047961346371584"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          }
+        ],
+        "conversation_id": "2110047965591241006",
+        "created_at": "2026-10-13T16:40:12.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:40:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110047965591241006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HLmfPD6gnC",
+              "end": 133,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+              "media_key": "3_2110047961312813056",
+              "start": 110,
+              "url": "https://t.co/HLmfPD6gnC"
+            },
+            {
+              "display_url": "pic.x.com/HLmfPD6gnC",
+              "end": 133,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+              "media_key": "3_2110047961346371584",
+              "start": 110,
+              "url": "https://t.co/HLmfPD6gnC"
+            },
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2104273781372174604",
+              "start": 134,
+              "url": "https://t.co/uYgzoBHo0f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110047965591241006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110047961312813056"
+          },
+          {
+            "media_key": "3_2110047961346371584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104273781372174604",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "闲着做了点非功能性的变化，把系统默认字体换成了IBM Plex系，很优雅吧。\n简体中文主要用械黑GB（Frex Sans GB），缺字部分回退IBM Plex Sans SC，再缺回退自带的Noto Sans CJK。 https://t.co/HLmfPD6gnC https://t.co/uYgzoBHo0f"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2104273781372174604",
+        "created_at": "2026-09-27T18:15:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T19:15:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104273781372174604"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2103672611226137048",
+              "start": 141,
+              "url": "https://t.co/DjSv44ONU0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104273781372174604",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 989,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103672611226137048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "自动亮度做好了。本来一个小小的自动亮度可用性开关不是什么值得说的事情，但是启用了之后发现实际怎么亮度只上不下，然后才发现这台机器的光感是埋在屏幕下面的，读环境光强度的时候就会把屏幕自己的亮度也漏进去，简直处处是惊吓，所以最后要把原厂的一套自发光补偿机制给移植进来，终于就是能用了。 https://t.co/DjSv44ONU0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ maimai 15076 オンゲキ R:FA.1 16.778 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 124,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 101,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110047965591241006",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2106617527715684702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4529,
+          "following_count": 363,
+          "like_count": 138715,
+          "listed_count": 18,
+          "media_count": 1609,
+          "tweet_count": 24383
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

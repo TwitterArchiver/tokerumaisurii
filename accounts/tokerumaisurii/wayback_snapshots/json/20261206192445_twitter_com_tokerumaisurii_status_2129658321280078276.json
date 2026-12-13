@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2129620318683898024",
+    "created_at": "2026-12-06T19:24:45.000Z",
+    "display_text_range": [
+      17,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T20:24:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129658321280078276"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1667752579596685313",
+          "start": 0,
+          "username": "Overexhaustion9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129658321280078276",
+    "in_reply_to_user_id": "1667752579596685313",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129620318683898024",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Overexhaustion9 我草这要是什么暗恋剧情我还得感动一会但小团体蛐蛐人能这样让我感觉是不是心智年龄困在了初中没毕业出来"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2129620318683898024].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2129620318683898024",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2129620318683898024"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2129620318683898024",
+        "created_at": "2026-12-06T19:24:45.000Z",
+        "display_text_range": [
+          17,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:24:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129658321280078276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1667752579596685313",
+              "start": 0,
+              "username": "Overexhaustion9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129658321280078276",
+        "in_reply_to_user_id": "1667752579596685313",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129620318683898024",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Overexhaustion9 我草这要是什么暗恋剧情我还得感动一会但小团体蛐蛐人能这样让我感觉是不是心智年龄困在了初中没毕业出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "魔法和奇迹都是存在的，兔耳朵的小虚空可以飘在半空中",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129658321280078276",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4641,
+          "following_count": 284,
+          "like_count": 151330,
+          "listed_count": 16,
+          "media_count": 1750,
+          "tweet_count": 26085
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-11T04:36:33.000Z",
+        "description": "玩音游的，分享一些日常 猪:@ysn42231385235",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 14,
+                "username": "ysn42231385235"
+              }
+            ]
+          }
+        },
+        "id": "1667752579596685313",
+        "is_identity_verified": false,
+        "location": "xxxxxxxx",
+        "most_recent_tweet_id": "2129354678958014816",
+        "name": "Alice",
+        "pinned_tweet_id": "2129620318683898024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667752579596685313/1724466374",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063468319349583872/UqpjS7ne_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 674,
+          "like_count": 11029,
+          "listed_count": 0,
+          "media_count": 550,
+          "tweet_count": 3440
+        },
+        "url": "",
+        "username": "Overexhaustion9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

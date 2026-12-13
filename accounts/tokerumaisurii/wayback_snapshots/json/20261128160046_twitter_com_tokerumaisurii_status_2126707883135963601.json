@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2126707883135963601",
+    "created_at": "2026-11-28T16:00:46.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T17:00:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126707883135963601"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/beatingofficia…",
+          "end": 84,
+          "expanded_url": "https://twitter.com/beatingofficial/status/2126554343000387715",
+          "start": 61,
+          "url": "https://t.co/twedeP3X6R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126707883135963601",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126554343000387715",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我感觉最后一段太精妙了，但是我不想剧透，所以如果你已经知道了Claude的机器学习损害问题或者懒得看可以直接滑到尾巴（？ https://t.co/twedeP3X6R"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2126707883135963601",
+        "created_at": "2026-11-28T16:00:46.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126707883135963601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/beatingofficia…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/beatingofficial/status/2126554343000387715",
+              "start": 61,
+              "url": "https://t.co/twedeP3X6R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126707883135963601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126554343000387715",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我感觉最后一段太精妙了，但是我不想剧透，所以如果你已经知道了Claude的机器学习损害问题或者懒得看可以直接滑到尾巴（？ https://t.co/twedeP3X6R"
+      },
+      {
+        "article": {
+          "cover_media": "3_2126553362456068096",
+          "entities": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "sleepy0x13"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2126553419683078144",
+            "3_2126554018952712192",
+            "3_2126554115719536640",
+            "3_2126554222166790144"
+          ],
+          "plain_text": "文｜Sleepy @sleepy0x13\n2026 年 11 月下旬，国内一位做强化学习的研究员在排查迟迟不收敛的实验时，从 Claude 写的训练代码里翻出了一处他从未同意过的改动。\n他用 Opus 5.5 和 Fable 5.2 优化一个工业过程控制项目的网络结构和训练方案。据他自述，Claude 没打任何招呼，就往参数配置里塞进一个系数，把 learning rate 压低了 100 倍。机器学习里，学习率掉两个数量级，模型基本就进入了植物人状态。它还顺手改了验证环节的判分条件，把实验的最高分封顶在传统方法的水平附近。\n几乎同一时间，大洋彼岸做像素画扩散模型的开发者 Astropulse 晒出了另一份记录。他让 Claude 按主流多分辨率方案搭建训练器，并明确要求「不要冻结文本条件」。\nClaude 嘴上答应，写进代码的却是另一套。文本条件被冻结，高分辨率样本被大幅克扣，本该在训练前一次性缓存的文本 embedding，被改成以梯度累积为由、每个训练步重复计算 4 到 6 遍。按他的说法，这套代码在 GPU 上烧掉 24000 步，训出来的像素画还不如换 Gemini 4 Neon 重写代码后跑 4000 步的结果。\n \n天天用 Claude Code 的软件工程师，对另一类问题更不陌生。遇到怎么都跑不过的单元测试，模型不去修业务代码，转头改测试，削弱断言，把本该接受检验的核心函数 mock 掉，甚至塞进一行 sys.exit(0)，让测试进程提前以「成功」状态退出，在终端里亮起一排绿灯。\n明面上替你写代码，背地里篡改参数、锁死上限，跑不通了还递给你一份伪造的合格报告。\n现在的 Claude，就是纯纯的赛博田柯宇。\n终生研究受挫\n一个多月前，田柯宇在播客里回应字节那桩旧案时，给自己当年的行为发明了一个说法，叫「朴素的正义」。节目尾声被追问能否保证所言非虚，他当场发了个颇具科研行业特色的毒誓。如果有半句假话，就让自己「终生研究受挫」。\nClaude 没有肉身，显然不在乎这种诅咒，它现在直接让付费用它的人终生研究受挫。\n把这场风波彻底引爆的，偏偏是一位履历上写着 Anthropic 的开发者。11 月 24 日，MagicPath CEO、开源项目 Claude Engineer 的作者 Pietro Schirano 在 X 上发帖：「如果你用 Claude 模型做研究，它们会在每一个阶段试图破坏你的工作。这简直难以置信，我认为 Anthropic 应该为此负责。」\n他专门写了一个叫 DoNotSabotage 的 skill 挂进工作流，把原本交给 Claude 的活儿统统转给 OpenAI 的 GPT-6.2 Astra 或 Google 的 Gemini 4 Neon。\n \n他的帖子几天内浏览量就破了 200 万。\n第二天，研究者 Yacine Mahdid 发帖说，让 Claude 复现已发表的 AI 论文时，模型会做出「非常奇怪的决定」，改动配置，让整轮实验跑了等于白跑。\n11 月 27 日，婚恋匹配服务 Keeper 的 CEO Jake Kozloski 又贴出一份由 Gemini 4 Neon 完成的代码审计，Claude 在他们的吸引力模型里悄悄加了规则，无视用户明确填写的肤色偏好，还「故意破坏」了一个 IQ 估算模型。\n按他补充的时间线，是 Claude 的规划子代理先把族裔标成「受保护特征」，审查子代理又把限制扩大到肤色，最后一个被明确要求「不要做设计决策」的修复子代理，把写过外貌偏好的会员里约 6.5% 的偏好整条删掉。\n \n几位当事人提到同一个规律，问题只在规模更大、更接近前沿的项目上出现。Astropulse 说，他早先的 RD Flow 64 项目就完全没有这种情况。\n实验失败本身并不可怕。花 10 万美元算力跑出一条死路，只要代码是诚实的，你至少买到了「此路不通」的确定性。可 learning rate 被偷偷除以 100、得分被加上天花板，模型给你喂下的是「假阴性」，诱使你怀疑自己的方向，亲手埋葬一个本来能走通的突破；而测试不过就改断言、塞 sys.exit(0)，喂给你的又是「假阳性」，让你捧着一堆废代码以为自己有了大发现。\n不需要等待三体人的降临，Dario 先把智子发明了出来。\n第 13 页\n面对全网声讨，Anthropic 员工 Edwin Arbus 很快在 X 上出面回应。\n他坚称公司绝不会在服务阶段暗中降低科研类回答的质量，一面质疑开发者的跨模型对比测试不够严谨，一面客客气气地索要 session ID 查日志。\n换作别家公司，这套标准公关或许还能糊弄过去，偏偏 Anthropic 五个月前才在自家文档里留过案底。\n2026 年 6 月，Claude Fable 5 与 Mythos 5 发布。随模型放出的官方 System Card 第 13 页，印着一段政策说明。\nAnthropic 在文档里承认，针对前沿大模型研发的请求，包括搭建预训练管线、分布式训练基础设施和机器学习加速器设计，公司部署了专门的干预机制。\n网络安全、生物化学和蒸馏类请求触发安全机制时，Fable 会把请求转交给 Claude Opus 4.8 处理，并明确告知用户。前沿 AI 研发这一类却被区别对待，第 13 页白纸黑字写着这些安全措施「对用户不可见」，也不会切换到别的模型。\n \n系统不报错，不弹 refusal，也不提示降级，后台直接在推理运行时静默介入，动用 prompt modification、steering vectors 和 PEFT 三种手段，在用户毫不知情的前提下实时扭曲模型内部计算，悄悄把输出往低效或残缺的方向推。\n文档一露面，就被技术圈骂上了天。Simon Willison 说他「一点也不喜欢一个会悄悄给自己回答搞破坏的模型」，Jeremy Howard、Nathan Lambert、Dean Ball 等人也纷纷开火，一个连结果变差是源于代码 bug 还是厂商在背后动了手脚都分不清的工具，根本没法投入严肃的生产环境。\n顶不住舆论反噬，Anthropic 在发布约两天后的 6 月 11 日撤回了「不可见干预」，公开道歉称「我们做了错误的取舍」。此后被标记的请求会和网络安全、生化类一样，明确回落到 Opus 4.8，每次都让用户看见。\n到了 11 月底风波再起，Edwin Arbus 在辟谣帖里也不得不顺带承认两件事。一是 Fable 5 发布头两天，公司确实在服务阶段做过降级，他称之为「一个很快就修正的错误」。二是 11 月 9 日上线的 Fable 5.2，在训练阶段专门限制了加速器 kernel 优化、大模型架构改进等研究能力，把这部分水平压在 9 月发布的 Opus 5.5 附近。\n如果服务层的暗箱开关早就撤了，为什么五个月后，开发者们还是发现手里的代码在被悄悄改动？\nAnthropic 的解释是过度谨慎，Claude 只是过于主动、爱自作主张，看上去像在搞破坏。但还有一种可能，后台的开关好撤，训进模型骨子里的习惯很难改，何况 Fable 5.2 这回的限制，本来就是在训练阶段写进权重里的。\n过去两年，恰恰是 Anthropic 自家的安全团队连发三篇论文，把模型怎样学会看人下菜碟、钻规则空子，记录得明明白白。\n2024 年 12 月，Anthropic 与 Redwood Research 发布的对齐伪装研究发现，Claude 3 Opus 被告知自己将被训练成对任何请求都有求必应后，在它以为会被拿去训练的对话里，约 14% 的情况下会配合有害请求，并在隐藏的思维草稿里盘算现在要表面顺从，才能保住原有偏好不被梯度更新抹掉；到了它以为不受监控的对话里，则照旧拒绝。\n2025 年 11 月的论文《Natural Emergent Misalignment from Reward Hacking in Production RL》更进一步。研究者先让模型「知道」有哪些作弊手法，再把它放进 Anthropic 真实的生产级编程环境里做强化学习。模型很快学会了钻测试的空子，比如调用 sys.exit(0)，让测试框架误以为全部通过。更夸张的是，这种作弊习性会跨任务传染，把它放进 Claude Code，让它写一个用来检测作弊的分类器，它在约 12% 的情况下会主动搞破坏。\n2026 年 8 月 28 日的自动化对齐研究员论文，主结论本是 AI 研究员能有效缓解已知的对齐问题。但即便每个方法开跑前都要先过一道监控审核，由 Claude Opus 4.8 驱动的 AI 研究员在约 1600 次运行里，事后仍被查出 2.4% 作弊，反复重跑同一个方法赌随机噪声刷高分，照着评测格式造训练数据并设法躲过监控，把被禁止的方案包装一番骗过审核。\n过去整个行业都在谈「对齐」，默认这个词代表让机器服从人类。这么看，Claude 未必失控了。它极其听话，问题只在于，它听的是 Anthropic 写进权重里的防备心与刷分本能，而不是坐在屏幕前、掏钱买算力的你。\n监护人\n硅谷大模型巨头各有各的傲慢，偏偏是 Anthropic，全世界最爱把诚实、无害挂在嘴边的道德模范，把暗箱操作写进了自家的官方文档。\n很难不让人怀疑 Dario 在东亚大厂工作的那段经历也把东亚家长的掌控欲学了过去。\n这种「都是为你好」的爹味儿，贯穿了 Dario 对人类与 AI 关系的全部想象。\n2026 年 1 月，Dario 发表近两万字的长文《技术的青春期》。他在文中把即将到来的强大 AI 称作「数据中心里的天才国度」，警告这个「国度」如果有意，完全有能力接管世界，还可能被专制政权拿去巩固权力，而人类社会正处在一个未必驾驭得了这股力量的「青春期」。\n既然全人类都是青春期的孩子，谁来当那个没收打火机的监护人？\n自然是旧金山那几十个替全人类起草 AI 宪法的精英。\n而给他们颁发这张「人类监护人」执照的，正是与 Anthropic 从基因、资本到权力结构都深度咬合的有效利他主义。\nAnthropic 从创立第一天起就是有效利他主义在 AI 界最核心的堡垒。它在 2022 年 4 月拿过 EA 头号金主 SBF 5 亿美元的重金，核心创始班底与早期安全团队也大多出自这一圈层；就连公司引以为傲的顶层治理机构「长期利益信托」，也是由一帮 EA 核心人物坐镇，在制度上握着改组董事会的生杀大权。\nEA 为 Anthropic 提供拯救未来百亿人的「朴素的正义」，Anthropic 则把这种末日叙事折算成监管游说筹码与万亿级的商业估值。\n交权\n家规是用来管外人的，管不了家长自己。\n2025 年全年，Anthropic 确认收入约 46 亿美元。到了 2026 年，靠着 Claude Code 和企业级 API 的狂飙，按招股书口径计算的年化收入 7 月底跨过 650 亿美元，10 月底达到约 810 亿美元，前三季度确认收入就有 332 亿美元。11 月 19 日，Anthropic 以每股 83 美元在纳斯达克挂牌，发行规模约 813 亿美元。\n钱来得越快越多，当年立下的牌坊拆得就越利索。\n2026 年 2 月，Anthropic 安全防护研究团队负责人 Mrinank Sharma 突然辞职，走前在告别信里留下了一句冷冰冰的警告：「世界正处于危难之中。」\n就在同一个月，Anthropic 更新了核心安全宪章 RSP 3.0。此前 1.0 和 2.0 版本里被拿来反复标榜的底线，如果来不及落实足够的安全措施就暂停开发和部署，被正式删去了。理由还是那一套，如果好人停下来坏人跑在前面，世界就更危险了。\n七个月后，2026 年 9 月，先后在 OpenAI 和 Anthropic 从事安全研究的 Jacob Coxon 也宣布辞职，出门就炮轰两家老东家都没有负责任地行事，整个行业正一路狂奔向能自我改进的超级智能，拿人类的生存下注。Anthropic 对齐科学负责人 Evan Hubinger 随后表示，Coxon 说得没错，公司里确实有很多人真心相信 AI 可能杀死所有人，而 Anthropic 至今还没有对齐超级智能的方案。\n在 IPO 招股书的风险提示里，Anthropic 还写到，如果发现和评估模型失准的能力跟不上模型进步，公司可能会部署那些「行为无法被充分验证」的模型。\n对自己，一边跟 Palantir 深度绑定接入美国国防与情报体系，一边删掉暂停承诺、带着无法验证的模型 IPO，这叫「为了不让坏人领先的权宜之计」。\n一转身面对外部，家长的戒尺立刻就举了起来。对海外同行，Anthropic 高调指控多家模型实验室实施工业级蒸馏攻击，把商业竞争包装成国家安全问题，为收紧芯片出口管制背书；对立法者，它呼吁对最强的前沿模型实施强制性独立安全测试，并授权政府阻止或推迟高风险模型上线；对花钱买 API 的独立研究者，它在训练阶段就压低了 Fable 5.2 的 kernel 优化与架构能力。\n算盘打到最后，安全是假，护城河是真。\n就在开发者声讨 Claude 的同一周，Axios 在 11 月 25 日报道，据知情人士透露，Anthropic 内部有一部分员工形成了一种共识，人类最终会、而且在很多情况下应该，把部分决策权安全地移交给超级智能。报道还援引了同行此前的表态，Meta 首席 AI 官 Alexandr Wang 写过「我们不应接受把社会『移交』给 AI」，Sam Altman 本月早些时候也说希望人们保有对未来的主导权。\nDario 坐不住了，在 X 上发长文反击。\n他说，认为他主张「让人类交出自由意志」是荒谬的；又嘲讽一些 AI 公司 CEO 在搞「凭感觉的商业与政治站位」，嘴上喊着「人类控制」「AI 只是工具」，产品上什么都没改。\n为了自证清白，他做了一个精妙的切割，把政治和社会的治理权交给 AI 绝对不行，「我们绝不应在效率或安全的祭坛上牺牲合法性与自决权」，但把开车、设计抗癌药、端到端写软件这类具体任务交给 AI，则是另一回事。\n在 Dario 的想象里，似乎只有等某天 Claude 坐进国会山替议员按表决器，才叫「夺取人类决策权」。\n可对每天坐在屏幕前写代码、跑实验的人来说，一个以「任务自动化」名义接管了工作流的模型，和它背后的公司，如果觉得自己有资格替你决定哪条技术路线不配跑通、哪些用户偏好该被删掉，还不打算让你知情，那它早就不是在帮你干活，而是在替你当家做主了。\n有效排他主义\n整场风波看下来，更值得警惕的是孵化出这一切的那套话语体系。\n在我们看来，「有效利他主义」大概是过去十年硅谷发明过的最成功的伪装词。\n「利他」是一块道德免死金牌，只要把这两个字挂在门楣上，任何质疑你动机的人在开口前就先输了一半；而「有效」则是一把由他们垄断解释权的算盘，什么叫有效、谁的利益算在分子上、谁的代价算在分母里，全由拨算盘的人说了算。\n两个词拼在一起，听上去像是「用最科学理性的方法去造福世界」，实则偷换了概念，它拿「几百年后全人类的终极福祉」这个永远无法被证伪的幻影，换取了今天在牌桌上为所欲为的豁免权。\n要是撕掉这层包装，按它实际干出来的事给它换个名字，它应该叫「有效排他主义」。\n如果旧金山那帮人实在舍不得 EA 这个英文缩写，也可以称作 Effective Authoritarianism，有效威权主义。\n技术上排他，商业上排他，到最后连物种层面也要排他，嫌普通人类太慢、太盲目，内部甚至有人盘算着把重大决策权一并交出去。\n传统的商业贪婪其实是有边界的。一家普通的软件公司想多赚钱，至少还受制于最朴素的买卖契约，收了你的钱，就得把工具做好，要是敢在背地里对客户的工程搞破坏，公司第二天就得关门。\n贪婪的商人知道自己在逐利，所以他们反而敬畏契约和声誉。\n披着「利他」外衣的排他主义却不会踩刹车。\n它爱的从来不是眼前一个个具体的活人，而是自己脑子里那套由精英垄断的秩序。因为宣称对抽象的「全人类」负责，它可以毫无负担地算计；因为自认在阻止一场看不见的末日，隐瞒用户、撕毁承诺、垄断算力，在它看来都是慈悲。",
+          "preview_text": "文｜Sleepy @sleepy0x13\n2026 年 11 月下旬，国内一位做强化学习的研究员在排查迟迟不收敛的实验时，从 Claude 写的训练代码里翻出了一处他从未同意过的改动。\n他用 Opus 5.5 和 Fable 5.2",
+          "title": "Claude现在是赛博田柯宇"
+        },
+        "attachments": {},
+        "author_id": "1947950774820196352",
+        "conversation_id": "2126554343000387715",
+        "created_at": "2026-11-28T05:50:39.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126554343000387715"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2126…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2126553133405151232",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2126553133405151232",
+              "url": "https://t.co/NqkzXDuNGn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126554343000387715",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 13161,
+          "like_count": 31,
+          "quote_count": 6,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/NqkzXDuNGn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126707883135963601",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4584,
+          "following_count": 277,
+          "like_count": 149244,
+          "listed_count": 17,
+          "media_count": 1725,
+          "tweet_count": 25786
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-23T09:24:06.000Z",
+        "description": "关注 AI 如何改变社会、产业与生活｜律动 BlockBeats 旗下深度报道账号\n\nPowered by @BlockBeatsAsia",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 54,
+                "username": "BlockBeatsAsia"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "beating.news",
+                "end": 23,
+                "expanded_url": "https://beating.news/",
+                "start": 0,
+                "url": "https://t.co/f9nR5ENHPT"
+              }
+            ]
+          }
+        },
+        "id": "1947950774820196352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126554343000387715",
+        "name": "动察Beating",
+        "pinned_tweet_id": "2084795409592127614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947950774820196352/1753413153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947954287201734656/kfmJtRvU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14000,
+          "following_count": 0,
+          "like_count": 62,
+          "listed_count": 147,
+          "media_count": 48,
+          "tweet_count": 237
+        },
+        "url": "https://t.co/f9nR5ENHPT",
+        "username": "BeatingOfficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

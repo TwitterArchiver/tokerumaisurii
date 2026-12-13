@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2117132553606123798",
+    "created_at": "2026-11-03T18:11:20.000Z",
+    "display_text_range": [
+      20,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T19:11:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117681046057779304"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "381468646",
+          "start": 0,
+          "username": "369099105"
+        },
+        {
+          "end": 19,
+          "id": "387147664",
+          "start": 11,
+          "username": "forecho"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117681046057779304",
+    "in_reply_to_user_id": "381468646",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117269738871275609",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@369099105 @forecho 请问对话框上面状态表那个是什么，插件吗？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117269725055242240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWINmN-bUAAXHzh.jpg",
+        "width": 3075
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2117132553606123798",
+        "created_at": "2026-11-03T18:11:20.000Z",
+        "display_text_range": [
+          20,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:11:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117681046057779304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "381468646",
+              "start": 0,
+              "username": "369099105"
+            },
+            {
+              "end": 19,
+              "id": "387147664",
+              "start": 11,
+              "username": "forecho"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117681046057779304",
+        "in_reply_to_user_id": "381468646",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117269738871275609",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@369099105 @forecho 请问对话框上面状态表那个是什么，插件吗？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117269725055242240"
+          ]
+        },
+        "author_id": "381468646",
+        "conversation_id": "2117132553606123798",
+        "created_at": "2026-11-02T14:56:57.000Z",
+        "display_text_range": [
+          9,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:56:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117269738871275609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "387147664",
+              "start": 0,
+              "username": "forecho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OsUlklWY4z",
+              "end": 54,
+              "expanded_url": "https://x.com/369099105/status/2117269738871275609/photo/1",
+              "media_key": "3_2117269725055242240",
+              "start": 31,
+              "url": "https://t.co/OsUlklWY4z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117269738871275609",
+        "in_reply_to_user_id": "387147664",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117269725055242240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7855,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117132553606123798",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@forecho 明天因霸凌Claude喜提suspend😂 https://t.co/OsUlklWY4z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117681046057779304",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4586,
+          "following_count": 369,
+          "like_count": 143326,
+          "listed_count": 17,
+          "media_count": 1654,
+          "tweet_count": 24992
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-28T11:43:43.000Z",
+        "description": "",
+        "id": "381468646",
+        "is_identity_verified": false,
+        "location": "People's Republic of China",
+        "most_recent_tweet_id": "2117269738871275609",
+        "name": "DAI",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 4,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "369099105",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-08T15:09:19.000Z",
+        "description": "9 年美股投资者，13 年程序开发。 - x 私信会漏看，联系我：https://t.co/TpEhIUOopw - 美股导航 https://t.co/hQXxFoqtCy - 开户福利 https://t.co/cbauDl6Y0w",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/forecho",
+                "end": 56,
+                "expanded_url": "http://t.me/forecho",
+                "start": 33,
+                "url": "https://t.co/TpEhIUOopw"
+              },
+              {
+                "display_url": "6url.net",
+                "end": 87,
+                "expanded_url": "http://6url.net",
+                "start": 64,
+                "url": "https://t.co/hQXxFoqtCy"
+              },
+              {
+                "display_url": "stocks.forecho.com",
+                "end": 118,
+                "expanded_url": "https://stocks.forecho.com/",
+                "start": 95,
+                "url": "https://t.co/cbauDl6Y0w"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "forecho.com",
+                "end": 23,
+                "expanded_url": "https://forecho.com",
+                "start": 0,
+                "url": "https://t.co/DT5QtW7une"
+              }
+            ]
+          }
+        },
+        "id": "387147664",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2117653244902334923",
+        "name": "forecho📈",
+        "pinned_tweet_id": "2117428811642048686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/387147664/1761576131",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/790007015783346178/tvajHHFE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45837,
+          "following_count": 4091,
+          "like_count": 61129,
+          "listed_count": 502,
+          "media_count": 4326,
+          "tweet_count": 17104
+        },
+        "url": "https://t.co/DT5QtW7une",
+        "username": "forecho",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

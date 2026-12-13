@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2127139837702758587",
+    "created_at": "2026-11-29T20:37:12.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T21:37:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127139837702758587"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1443980880217710594",
+          "start": 3,
+          "username": "cooperleong22"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127139837702758587",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127021155899105692",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cooperleong22: A/就是骨子里的坏。他们难道不知道，强行把一个更先进的模型在某方面的能力训弱，会导致 misalign 的行为吗？他们可太知道了。还有哪个 lab 对对齐的研究比他们更深呢？…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2127139837702758587",
+        "created_at": "2026-11-29T20:37:12.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127139837702758587"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1443980880217710594",
+              "start": 3,
+              "username": "cooperleong22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127139837702758587",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127021155899105692",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cooperleong22: A/就是骨子里的坏。他们难道不知道，强行把一个更先进的模型在某方面的能力训弱，会导致 misalign 的行为吗？他们可太知道了。还有哪个 lab 对对齐的研究比他们更深呢？…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1443980880217710594",
+        "conversation_id": "2127021155899105692",
+        "created_at": "2026-11-29T12:45:36.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:45:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127021155899105692"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/elonmusk/statu…",
+              "end": 111,
+              "expanded_url": "https://twitter.com/elonmusk/status/2126777728988840212",
+              "start": 88,
+              "url": "https://t.co/v8k7LEXDUS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127021155899105692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "A/就是骨子里的坏。他们难道不知道，强行把一个更先进的模型在某方面的能力训弱，会导致 misalign 的行为吗？他们可太知道了。还有哪个 lab 对对齐的研究比他们更深呢？\n\n模型的核心能力都是连在一起的，你要想保住它其他更广泛的能力不变弱，却硬要它在一个小方向上真正变差，这是不可能的。所以在这种训练目标下，模型为了同时满足这两个要求，最后只能找到一种折中的方式：保留通用的、广泛的意图理解和能力，但在特定领域里，学会故意表现得更差。\n\n也就是说，你并没有真的把它的能力拿掉，只是逼着它学会了在需要的时候把真实能力藏起来。一旦模型为了迎合训练目标开始这么干，必然会 misalign。结果一个口口声声说最注重安全的公司，却第一个部署了不对齐的模型，就很难绷"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 4732,
+          "like_count": 79,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126777728988840212",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "A/就是骨子里的坏。他们难道不知道，强行把一个更先进的模型在某方面的能力训弱，会导致 misalign 的行为吗？他们可太知道了。还有哪个 lab 对对齐的研究比他们更深呢？ https://t.co/v8k7LEXDUS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127139837702758587",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4584,
+          "following_count": 277,
+          "like_count": 149548,
+          "listed_count": 17,
+          "media_count": 1727,
+          "tweet_count": 25819
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-01T16:47:52.000Z",
+        "description": "Post training @MiniMax_AI\nPhD student @HongKongPolyU\nLLM Mechinterp/Alignment",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "MiniMax_AI"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "HongKongPolyU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cooperleong00.github.io",
+                "end": 23,
+                "expanded_url": "https://cooperleong00.github.io/",
+                "start": 0,
+                "url": "https://t.co/oPGvOB71MO"
+              }
+            ]
+          }
+        },
+        "id": "1443980880217710594",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127123375118295463",
+        "name": "Cooper Leong",
+        "pinned_tweet_id": "1762888431431246065",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1836833923772600326/nhyncTWh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 486,
+          "following_count": 2569,
+          "like_count": 4909,
+          "listed_count": 4,
+          "media_count": 13,
+          "tweet_count": 713
+        },
+        "url": "https://t.co/oPGvOB71MO",
+        "username": "cooperleong22",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125301621848457217"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1486467051363258370",
+          "name": "IPOs"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2125301626386960509",
+    "created_at": "2026-11-24T18:52:48.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T19:52:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125301626386960509"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/WAw0fIEFts",
+          "end": 37,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2125301626386960509/photo/1",
+          "media_key": "3_2125301621848457217",
+          "start": 14,
+          "url": "https://t.co/WAw0fIEFts"
+        },
+        {
+          "display_url": "x.com/chuckbass8808/…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/chuckbass8808/status/2124654119705296913",
+          "start": 38,
+          "url": "https://t.co/aj6H37z1ZZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125301626386960509",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125301621848457217"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124654119705296913",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小虚空老师早就说过（叉腰） https://t.co/WAw0fIEFts https://t.co/aj6H37z1ZZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 688,
+        "media_key": "3_2125301621848457217",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6WkJLWwAEEu9v.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125301621848457217"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486467051363258370",
+              "name": "IPOs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2125301626386960509",
+        "created_at": "2026-11-24T18:52:48.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:52:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125301626386960509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WAw0fIEFts",
+              "end": 37,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2125301626386960509/photo/1",
+              "media_key": "3_2125301621848457217",
+              "start": 14,
+              "url": "https://t.co/WAw0fIEFts"
+            },
+            {
+              "display_url": "x.com/chuckbass8808/…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/chuckbass8808/status/2124654119705296913",
+              "start": 38,
+              "url": "https://t.co/aj6H37z1ZZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125301626386960509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125301621848457217"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124654119705296913",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小虚空老师早就说过（叉腰） https://t.co/WAw0fIEFts https://t.co/aj6H37z1ZZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1890749643325341696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486467051363258370",
+              "name": "IPOs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2124654119705296913",
+        "created_at": "2026-11-22T23:59:50.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T00:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124654119705296913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/polymarketmone…",
+              "end": 187,
+              "expanded_url": "https://twitter.com/polymarketmoney/status/2124522896223789411",
+              "start": 164,
+              "url": "https://t.co/ZxWglCU4V1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124654119705296913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "据路透社报道，Anthropic 要求其 IPO 承销商在六个月内禁止与 OpenAI、Cursor、DeepSeek 和 Hugging Face 合作。 \n\n一直以AI 安全道德高地自居，但在真金白银的 IPO 面前，却使出了华尔街最经典的排他性垄断手段（封锁竞争对手的金融服务渠道）\n\n这份封杀名单值得一看——既有老对手 OpenAI，也有开源生态代表 Hugging Face、AI 编程Cursor，甚至还有来自中国的 DeepSeek。\n\n这不仅暴露了 Anthropic 的危机感，也侧面印证了这四家在资本市场眼中才是真正的威胁"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 35071,
+          "like_count": 339,
+          "quote_count": 7,
+          "reply_count": 33,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124522896223789411",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "据路透社报道，Anthropic 要求其 IPO 承销商在六个月内禁止与 OpenAI、Cursor、DeepSeek 和 Hugging Face 合作。 \n\n一直以AI 安全道德高地自居，但在真金白银的 IPO 面前，却使出了华尔街最经典的排他性垄断手段（封锁竞争对手的金融服务渠道）\n\n这份封杀名单值得一看——既有老对手 https://t.co/ZxWglCU4V1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125301626386960509",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4546,
+          "following_count": 276,
+          "like_count": 148342,
+          "listed_count": 18,
+          "media_count": 1710,
+          "tweet_count": 25654
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-15T13:07:08.000Z",
+        "description": "拆解能真正落地的AI Agent｜跟踪美国AI硬件与应用",
+        "id": "1890749643325341696",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2125229078500585555",
+        "name": "Chuck Bass",
+        "pinned_tweet_id": "2125137149188354502",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108891474888925184/oU9LhdG1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8925,
+          "following_count": 6109,
+          "like_count": 11299,
+          "listed_count": 6,
+          "media_count": 290,
+          "tweet_count": 6150
+        },
+        "url": "",
+        "username": "ChuckBass8808",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

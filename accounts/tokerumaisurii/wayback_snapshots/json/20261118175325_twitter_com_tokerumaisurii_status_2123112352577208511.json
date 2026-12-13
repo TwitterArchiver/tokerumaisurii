@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2123077959200436294",
+    "created_at": "2026-11-18T17:53:25.000Z",
+    "display_text_range": [
+      16,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:53:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123112352577208511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "962137921913470977",
+          "start": 0,
+          "username": "SerendipityArk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123112352577208511",
+    "in_reply_to_user_id": "962137921913470977",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123089898676928687",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SerendipityArk 其实我觉得最重要的是降低心力负担（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2123077959200436294",
+        "created_at": "2026-11-18T17:53:25.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123112352577208511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "962137921913470977",
+              "start": 0,
+              "username": "SerendipityArk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123112352577208511",
+        "in_reply_to_user_id": "962137921913470977",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123089898676928687",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SerendipityArk 其实我觉得最重要的是降低心力负担（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "962137921913470977",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2123077959200436294",
+        "created_at": "2026-11-18T16:24:11.000Z",
+        "display_text_range": [
+          16,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:24:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123089898676928687"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Production LLM deployments increasingly maintain heterogeneous model pools spanning order-of-magnitude cost differences. Existing routers make binary strong-vs-weak decisions and couple learned...",
+              "display_url": "arxiv.org/abs/2605.17106",
+              "end": 103,
+              "expanded_url": "https://arxiv.org/abs/2605.17106",
+              "images": [
+                {
+                  "height": 1000,
+                  "url": "https://pbs.twimg.com/news_img/2123089634095767552/LkoQUojL?format=jpg&name=orig",
+                  "width": 1000
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123089634095767552/LkoQUojL?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 80,
+              "status": 200,
+              "title": "HyDRA: Hybrid Dynamic Routing Architecture for Heterogeneous LLM Pools",
+              "unwound_url": "https://arxiv.org/abs/2605.17106",
+              "url": "https://t.co/sNUs5grceZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123089898676928687",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123077959200436294",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 自动选择模型这个 GitHub Copilot 已经做了，效果主要是降低 cost，对于 performance 没什么提升\n\nhttps://t.co/sNUs5grceZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123112352577208511",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4534,
+          "following_count": 270,
+          "like_count": 146709,
+          "listed_count": 17,
+          "media_count": 1688,
+          "tweet_count": 25395
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-10T01:35:31.000Z",
+        "description": "退役 OIer｜「一个人的命运，当然要靠自我奋斗，但是也要考虑到历史的行程。」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "joefang.org",
+                "end": 23,
+                "expanded_url": "https://joefang.org/",
+                "start": 0,
+                "url": "https://t.co/VMNJc3hThn"
+              }
+            ]
+          }
+        },
+        "id": "962137921913470977",
+        "is_identity_verified": false,
+        "location": "Toronto, ON, Canada",
+        "most_recent_tweet_id": "2123089898676928687",
+        "name": "Serendipity 🤣",
+        "pinned_tweet_id": "1496803608578433026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/962137921913470977/1599228825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1301868905338605569/B0mxGuze_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 54,
+          "like_count": 117470,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 496
+        },
+        "url": "https://t.co/VMNJc3hThn",
+        "username": "SerendipityArk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

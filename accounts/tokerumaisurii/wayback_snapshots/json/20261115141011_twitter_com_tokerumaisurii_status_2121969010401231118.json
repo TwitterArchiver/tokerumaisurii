@@ -1,0 +1,536 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+          "id": "889972468953128960",
+          "name": "EXO"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+          "id": "889972468953128960",
+          "name": "EXO"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+          "id": "889972468953128960",
+          "name": "EXO"
+        }
+      }
+    ],
+    "conversation_id": "2121872215629271097",
+    "created_at": "2026-11-15T14:10:11.000Z",
+    "display_text_range": [
+      25,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:10:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121969010401231118"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1413448007362650115",
+          "start": 0,
+          "username": "Yayoi_no_yume"
+        },
+        {
+          "end": 24,
+          "id": "982427797296594945",
+          "start": 15,
+          "username": "G36_maid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121969010401231118",
+    "in_reply_to_user_id": "1413448007362650115",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121872215629271097",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yayoi_no_yume @G36_maid Antigravity已光荣成为不知道是谁的Exo之外最化蛆的一位……希望他们赶紧用强大的Gemini 4系列改进一下吧……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 796,
+        "media_key": "3_2121872072595161088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJnaGnbQAAVtYC.jpg",
+        "width": 1425
+      },
+      {
+        "height": 793,
+        "media_key": "3_2121872082787344384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJnaslboAAs7rM.jpg",
+        "width": 1429
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+              "id": "889972468953128960",
+              "name": "EXO"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+              "id": "889972468953128960",
+              "name": "EXO"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Members: Suho (수호), Chanyeol (찬열), Kai (카이), D.O (디오), Baekhyun (백현), Sehun (세훈), Xiumin (시우민), Chen (첸), Lay (레이)",
+              "id": "889972468953128960",
+              "name": "EXO"
+            }
+          }
+        ],
+        "conversation_id": "2121872215629271097",
+        "created_at": "2026-11-15T14:10:11.000Z",
+        "display_text_range": [
+          25,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:10:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121969010401231118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1413448007362650115",
+              "start": 0,
+              "username": "Yayoi_no_yume"
+            },
+            {
+              "end": 24,
+              "id": "982427797296594945",
+              "start": 15,
+              "username": "G36_maid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121969010401231118",
+        "in_reply_to_user_id": "1413448007362650115",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121872215629271097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yayoi_no_yume @G36_maid Antigravity已光荣成为不知道是谁的Exo之外最化蛆的一位……希望他们赶紧用强大的Gemini 4系列改进一下吧……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121872072595161088",
+            "3_2121872082787344384"
+          ]
+        },
+        "author_id": "1413448007362650115",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121872215629271097",
+        "created_at": "2026-11-15T07:45:33.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:45:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121872215629271097"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DrG3O3ZIMy",
+              "end": 60,
+              "expanded_url": "https://x.com/Yayoi_no_yume/status/2121872215629271097/photo/1",
+              "media_key": "3_2121872072595161088",
+              "start": 37,
+              "url": "https://t.co/DrG3O3ZIMy"
+            },
+            {
+              "display_url": "pic.x.com/DrG3O3ZIMy",
+              "end": 60,
+              "expanded_url": "https://x.com/Yayoi_no_yume/status/2121872215629271097/photo/2",
+              "media_key": "3_2121872082787344384",
+              "start": 37,
+              "url": "https://t.co/DrG3O3ZIMy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121872215629271097",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121872072595161088"
+          },
+          {
+            "media_key": "3_2121872082787344384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3886,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "FrontierHarness的最终结果也出来了，Pi和Codex真稳啊 https://t.co/DrG3O3ZIMy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121969010401231118",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4610,
+          "following_count": 369,
+          "like_count": 145498,
+          "listed_count": 17,
+          "media_count": 1680,
+          "tweet_count": 25280
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-09T10:40:52.000Z",
+        "description": "KISARAGIノ桜🌸/普通人/写真家📸/◂Ⓘ▸电吉他手🎸/🖌️绘画/文字📖/🥇Learn in public/LLM应用🔍/和开发者做朋友☀️/“🤖e/acc🚀”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.yayoi.love",
+                "end": 23,
+                "expanded_url": "http://blog.yayoi.love",
+                "start": 0,
+                "url": "https://t.co/5m3BySZ4lO"
+              }
+            ]
+          }
+        },
+        "id": "1413448007362650115",
+        "is_identity_verified": false,
+        "location": "朝焼の涙、青空の色、夕日の風、夜の月と星",
+        "most_recent_tweet_id": "2121954446515302410",
+        "name": "◂Ⓘ▸YAYOI の 夢",
+        "pinned_tweet_id": "1918326235861794892",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1413448007362650115/1696754274",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995478435255447552/upWdfDFt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5512,
+          "following_count": 4303,
+          "like_count": 22259,
+          "listed_count": 36,
+          "media_count": 4929,
+          "tweet_count": 27892
+        },
+        "url": "https://t.co/5m3BySZ4lO",
+        "username": "Yayoi_no_yume",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-07T01:20:14.000Z",
+        "description": "Let's all love Lain. Rust | Homelab | I use Arch BTW CS/ME@ntnu bu//ding systems, breaking i//usions.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/profile.php?id…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/profile.php?id=100010414500933",
+                "start": 0,
+                "url": "https://t.co/MNaZCz1xGi"
+              }
+            ]
+          }
+        },
+        "id": "982427797296594945",
+        "is_identity_verified": false,
+        "location": "taiwan",
+        "most_recent_tweet_id": "2121911538022027601",
+        "name": "G36_maid",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/982427797296594945/1787437065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085657296085164032/p0iRBiHO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 2566,
+          "like_count": 73974,
+          "listed_count": 3,
+          "media_count": 511,
+          "tweet_count": 10346
+        },
+        "url": "https://t.co/MNaZCz1xGi",
+        "username": "G36_maid",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

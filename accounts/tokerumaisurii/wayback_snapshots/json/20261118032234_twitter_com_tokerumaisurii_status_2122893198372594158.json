@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2122886148481847715",
+    "created_at": "2026-11-18T03:22:34.000Z",
+    "display_text_range": [
+      7,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:22:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122893198372594158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1998214287203176448",
+          "start": 0,
+          "username": "34e_7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122893198372594158",
+    "in_reply_to_user_id": "1998214287203176448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122886148481847715",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@34e_7 经典……但是我一年半载会狠狠清算一下"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2122886148481847715].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2122886148481847715",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2122886148481847715"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2122886148481847715",
+        "created_at": "2026-11-18T03:22:34.000Z",
+        "display_text_range": [
+          7,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:22:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122893198372594158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1998214287203176448",
+              "start": 0,
+              "username": "34e_7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122893198372594158",
+        "in_reply_to_user_id": "1998214287203176448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122886148481847715",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@34e_7 经典……但是我一年半载会狠狠清算一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122893198372594158",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4529,
+          "following_count": 270,
+          "like_count": 146584,
+          "listed_count": 17,
+          "media_count": 1688,
+          "tweet_count": 25366
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-09T02:13:21.000Z",
+        "description": "欲语泪先流\n有垃圾话 只过熟人 申请前做好心理准备\n恋人 @kocatia_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 29,
+                "username": "kocatia_"
+              }
+            ]
+          }
+        },
+        "id": "1998214287203176448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110973507618410999",
+        "name": "捣蛋猪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998214287203176448/1794233879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110921662367690752/T78lfnIy_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 16,
+          "like_count": 324,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 83
+        },
+        "url": "",
+        "username": "34e_7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

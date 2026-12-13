@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2116506399593353487",
+    "created_at": "2026-11-01T14:10:07.000Z",
+    "display_text_range": [
+      28,
+      179
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:10:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116895564482670795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "333782451",
+          "start": 0,
+          "username": "verruecktkosmos"
+        },
+        {
+          "end": 27,
+          "id": "1536363232373637120",
+          "start": 17,
+          "username": "ohayou792"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116895564482670795",
+    "in_reply_to_user_id": "333782451",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116566596495843549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@verruecktkosmos @ohayou792 你拿到一亿份私钥签名的文件，你也推不出私钥，甚至连公钥也推不出来啊。A\\的隐水印技术本身是公开的，就是DeepMind的SynthID-Text那种，但制作用到的私钥是保密的，并且连公钥验证也只是一个有限开放的接口所以公钥本身都不可能流出。相当于破解的理论机制早就知道了但目前整个地球的算力也逆不出来。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2116506399593353487",
+        "created_at": "2026-11-01T14:10:07.000Z",
+        "display_text_range": [
+          28,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:10:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116895564482670795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "333782451",
+              "start": 0,
+              "username": "verruecktkosmos"
+            },
+            {
+              "end": 27,
+              "id": "1536363232373637120",
+              "start": 17,
+              "username": "ohayou792"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116895564482670795",
+        "in_reply_to_user_id": "333782451",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116566596495843549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@verruecktkosmos @ohayou792 你拿到一亿份私钥签名的文件，你也推不出私钥，甚至连公钥也推不出来啊。A\\的隐水印技术本身是公开的，就是DeepMind的SynthID-Text那种，但制作用到的私钥是保密的，并且连公钥验证也只是一个有限开放的接口所以公钥本身都不可能流出。相当于破解的理论机制早就知道了但目前整个地球的算力也逆不出来。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "333782451",
+        "conversation_id": "2116506399593353487",
+        "created_at": "2026-10-31T16:22:55.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:22:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116566596495843549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1536363232373637120",
+              "start": 0,
+              "username": "ohayou792"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116566596495843549",
+        "in_reply_to_user_id": "1536363232373637120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 701,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116506399593353487",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ohayou792 只要是有规律的东西肯定会被破解，没什么黑盒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116895564482670795",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4584,
+          "following_count": 369,
+          "like_count": 142927,
+          "listed_count": 17,
+          "media_count": 1654,
+          "tweet_count": 24958
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-07-12T02:33:07.000Z",
+        "description": "faith hope love 愛與真理 | In God we trust | 新教 长老会 Evangelical Presbyterian Church | zh(sc tc) en de java python c++",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yimawusi.net/2021/11/28/sea…",
+                "end": 23,
+                "expanded_url": "https://yimawusi.net/2021/11/28/search-the-scriptures-introduction/",
+                "start": 0,
+                "url": "https://t.co/mLZW2BHMQ2"
+              }
+            ]
+          }
+        },
+        "id": "333782451",
+        "is_identity_verified": false,
+        "location": "Weltzentrum",
+        "most_recent_tweet_id": "2116888637598056477",
+        "name": "Joshua_keine Ahnung",
+        "pinned_tweet_id": "1203242552813608960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/333782451/1617304617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1559574688833175552/VPU1hFTD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 690,
+          "like_count": 89532,
+          "listed_count": 15,
+          "media_count": 948,
+          "tweet_count": 47398
+        },
+        "url": "https://t.co/mLZW2BHMQ2",
+        "username": "verruecktkosmos",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-13T15:02:07.000Z",
+        "description": "独立开发者｜ AI 大模型重度使用者\n🛠️ 专注：怎么用最低成本用上顶级模型｜ AI 工具实测 ｜开源项目实操\n只分享自己亲自跑通的避坑经验与省钱方案 ⬇️ 不听画饼，只看落地。",
+        "id": "1536363232373637120",
+        "is_identity_verified": false,
+        "location": "Calgary",
+        "most_recent_tweet_id": "2116888943274975255",
+        "name": "Unicorn",
+        "pinned_tweet_id": "2115081704704762011",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945006659241435136/5upKCuw8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2302,
+          "following_count": 1503,
+          "like_count": 1476,
+          "listed_count": 5,
+          "media_count": 243,
+          "tweet_count": 3108
+        },
+        "url": "",
+        "username": "ohayou792",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

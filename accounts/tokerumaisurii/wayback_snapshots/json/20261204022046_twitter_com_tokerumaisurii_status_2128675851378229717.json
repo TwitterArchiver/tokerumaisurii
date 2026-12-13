@@ -1,0 +1,490 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Senator Elizabeth Warren (MA)",
+          "id": "10045102759",
+          "name": "Elizabeth Warren"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Senator Elizabeth Warren (MA)",
+          "id": "10045102759",
+          "name": "Elizabeth Warren"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1420050770829799426",
+          "name": "Alibaba Group"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Senator Elizabeth Warren (MA)",
+          "id": "10045102759",
+          "name": "Elizabeth Warren"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2128675851378229717",
+    "created_at": "2026-12-04T02:20:46.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T03:20:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128675851378229717"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jordanschachte…",
+          "end": 167,
+          "expanded_url": "https://twitter.com/jordanschachtel/status/2128556445767454796",
+          "start": 144,
+          "url": "https://t.co/e15zryNEN2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128675851378229717",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128556445767454796",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "美国人也有自己的通商宽衣啊。感觉Warren属于是小时候工薪家庭太苦了，虽然最后几经波折努力读了顶尖法学院JD，成为学术精英，但是再也没有人和时机会给她补讲点什么阿里巴巴和四十大盗之类的儿童故事了，童年缺的一部分经验就一直缺了下去，所以对此根本没有印象可以兜底（并且也没做够准备工作）。 https://t.co/e15zryNEN2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 37570,
+        "height": 720,
+        "media_key": "13_2128556396610260992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128556396610260992/img/t-LEL1GKSP934QpX.jpg",
+        "public_metrics": {
+          "view_count": 27851
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128556396610260992/vid/avc1/480x270/UlJ4sC67CcpK0lw4.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128556396610260992/vid/avc1/640x360/hDu36Kp2A4UikOpt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128556396610260992/vid/avc1/1280x720/7mk30vamgdLx5vLX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128556396610260992/pl/_0of33vMdC1wiW6s.m3u8?v=2d8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1420050770829799426",
+              "name": "Alibaba Group"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2128675851378229717",
+        "created_at": "2026-12-04T02:20:46.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T03:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128675851378229717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jordanschachte…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/jordanschachtel/status/2128556445767454796",
+              "start": 144,
+              "url": "https://t.co/e15zryNEN2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128675851378229717",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128556445767454796",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "美国人也有自己的通商宽衣啊。感觉Warren属于是小时候工薪家庭太苦了，虽然最后几经波折努力读了顶尖法学院JD，成为学术精英，但是再也没有人和时机会给她补讲点什么阿里巴巴和四十大盗之类的儿童故事了，童年缺的一部分经验就一直缺了下去，所以对此根本没有印象可以兜底（并且也没做够准备工作）。 https://t.co/e15zryNEN2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128556396610260992"
+          ]
+        },
+        "author_id": "535643852",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1420050770829799426",
+              "name": "Alibaba Group"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Elizabeth Warren (MA)",
+              "id": "10045102759",
+              "name": "Elizabeth Warren"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2128556445767454796",
+        "created_at": "2026-12-03T18:26:17.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:26:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128556445767454796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wm0rKJRxpr",
+              "end": 140,
+              "expanded_url": "https://x.com/JordanSchachtel/status/2128556445767454796/video/1",
+              "media_key": "13_2128556396610260992",
+              "start": 117,
+              "url": "https://t.co/wm0rKJRxpr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128556445767454796",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128556396610260992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 67062,
+          "like_count": 1214,
+          "quote_count": 38,
+          "reply_count": 155,
+          "retweet_count": 142
+        },
+        "reply_settings": "everyone",
+        "text": "In which Sen Warren displays her technological prowess by referring to Alibaba as ALI-ABA three times in 20 seconds. https://t.co/wm0rKJRxpr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128675851378229717",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4625,
+          "following_count": 282,
+          "like_count": 150628,
+          "listed_count": 16,
+          "media_count": 1738,
+          "tweet_count": 25976
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-03-24T19:38:57.000Z",
+        "description": "AI/SI Policy | World Politics |  Publisher of The Dossier | Jds921@protonmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dossier.today",
+                "end": 23,
+                "expanded_url": "http://dossier.today",
+                "start": 0,
+                "url": "https://t.co/BgPHBXwQ1S"
+              }
+            ]
+          }
+        },
+        "id": "535643852",
+        "is_identity_verified": false,
+        "location": "Florida",
+        "most_recent_tweet_id": "2128668296711163998",
+        "name": "Jordan Schachtel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/535643852/1547168949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1895713296914812928/fYQCg_uY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301573,
+          "following_count": 1841,
+          "like_count": 104649,
+          "listed_count": 1916,
+          "media_count": 3653,
+          "tweet_count": 74121
+        },
+        "url": "https://t.co/BgPHBXwQ1S",
+        "username": "JordanSchachtel",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

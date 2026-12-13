@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2126739032512016726",
+    "created_at": "2026-11-29T00:25:02.000Z",
+    "display_text_range": [
+      16,
+      192
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T01:25:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126834788036472860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "187122255",
+          "start": 0,
+          "username": "NSP_builder_ca"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126834788036472860",
+    "in_reply_to_user_id": "187122255",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126832346641096783",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NSP_builder_ca 哇帮到人了好耶（）\n\n我觉得主要也是Markdown本来就是以空格分词语言为中心设计的（例如此处`$96`前如果有个空格估计就会正确判定为不转化），所以一到CJK场景就水土不服（尤其不拿空格手动实现视觉空白，比如依赖text-autospace），也才有了remark-cjk-friendly{,-gfm-strikethrough}这种项目的出现。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 384,
+        "media_key": "3_2126832306845523968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQGtvJaIAA3UfO.jpg",
+        "width": 1876
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2126739032512016726",
+        "created_at": "2026-11-29T00:25:02.000Z",
+        "display_text_range": [
+          16,
+          192
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:25:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126834788036472860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "187122255",
+              "start": 0,
+              "username": "NSP_builder_ca"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126834788036472860",
+        "in_reply_to_user_id": "187122255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126832346641096783",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NSP_builder_ca 哇帮到人了好耶（）\n\n我觉得主要也是Markdown本来就是以空格分词语言为中心设计的（例如此处`$96`前如果有个空格估计就会正确判定为不转化），所以一到CJK场景就水土不服（尤其不拿空格手动实现视觉空白，比如依赖text-autospace），也才有了remark-cjk-friendly{,-gfm-strikethrough}这种项目的出现。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126832306845523968"
+          ]
+        },
+        "author_id": "187122255",
+        "conversation_id": "2126739032512016726",
+        "created_at": "2026-11-29T00:15:20.000Z",
+        "display_text_range": [
+          16,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126832346641096783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6HwtMNfsnd",
+              "end": 127,
+              "expanded_url": "https://x.com/NSP_builder_ca/status/2126832346641096783/photo/1",
+              "media_key": "3_2126832306845523968",
+              "start": 104,
+              "url": "https://t.co/6HwtMNfsnd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126832346641096783",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126832306845523968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126739032512016726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 其实是客户端渲染markdown的格式识别问题，渲染器要考虑的内容太多还容易误判，现在网页端普遍还有大量渲染失败的情况。（查了一下我写的渲染器也有一点问题，我去改了，谢谢你） https://t.co/6HwtMNfsnd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126834788036472860",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4584,
+          "following_count": 277,
+          "like_count": 149368,
+          "listed_count": 17,
+          "media_count": 1727,
+          "tweet_count": 25802
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-05T09:37:36.000Z",
+        "description": "",
+        "id": "187122255",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126832346641096783",
+        "name": "James",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/187122255/1788665652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012334699146883072/f-0jtSlV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 38,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "NSP_builder_ca",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      }
+    ],
+    "conversation_id": "2115496414432428166",
+    "created_at": "2026-10-28T17:49:59.000Z",
+    "display_text_range": [
+      11,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T18:49:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115501346615083474"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "283511225",
+          "start": 0,
+          "username": "suwakopro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115501346615083474",
+    "in_reply_to_user_id": "283511225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115496414432428166",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suwakopro 不是，拉到顶有128GB/16TB吧，以前3000USD就能拿下吗……\n不过我觉得其实USB4隧道出来之后买苹果电脑几乎没必要加任何内置存储了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "3_2115495840882323456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvAQkebcAASCkX.jpg",
+        "width": 930
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2115496414432428166",
+        "created_at": "2026-10-28T17:49:59.000Z",
+        "display_text_range": [
+          11,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115501346615083474"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "283511225",
+              "start": 0,
+              "username": "suwakopro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115501346615083474",
+        "in_reply_to_user_id": "283511225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115496414432428166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suwakopro 不是，拉到顶有128GB/16TB吧，以前3000USD就能拿下吗……\n不过我觉得其实USB4隧道出来之后买苹果电脑几乎没必要加任何内置存储了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115495840882323456"
+          ]
+        },
+        "author_id": "283511225",
+        "conversation_id": "2115496414432428166",
+        "created_at": "2026-10-28T17:30:23.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:30:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115496414432428166"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KLFENvWKAT",
+              "end": 95,
+              "expanded_url": "https://x.com/suwakopro/status/2115496414432428166/photo/1",
+              "media_key": "3_2115495840882323456",
+              "start": 72,
+              "url": "https://t.co/KLFENvWKAT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115496414432428166",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115495840882323456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "当年我的m1max拉到顶当时才3000多，现在完全不敢拉到顶了，内存，硬盘和现在一样就这么多钱了，现在电脑是真的好贵啊。\n感觉工资不涨，啥都涨 https://t.co/KLFENvWKAT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115501346615083474",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4572,
+          "following_count": 367,
+          "like_count": 142066,
+          "listed_count": 17,
+          "media_count": 1648,
+          "tweet_count": 24845
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-17T12:45:21.000Z",
+        "description": "🚀 e/acc 技术乐观主义者 | 💻 静态强类型类型爱好者 | 🎲 发言随机生成 | 📊 实证分析大于规范分析 | 🌐 水平思考 | @suwako@mas.to | https://t.co/AeMdArn8vl",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/suwako…",
+                "end": 108,
+                "expanded_url": "https://bsky.app/profile/suwakopro.bsky.social",
+                "start": 85,
+                "url": "https://t.co/AeMdArn8vl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "suwako.dev",
+                "end": 23,
+                "expanded_url": "http://suwako.dev",
+                "start": 0,
+                "url": "https://t.co/YXdJuK3lSY"
+              }
+            ]
+          }
+        },
+        "id": "283511225",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2115500724939559371",
+        "name": "Suwako — e/acc",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/283511225/1756617481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077639275487825920/qeeWt0vC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3255,
+          "following_count": 857,
+          "like_count": 40193,
+          "listed_count": 18,
+          "media_count": 417,
+          "tweet_count": 16648
+        },
+        "url": "https://t.co/YXdJuK3lSY",
+        "username": "suwakopro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

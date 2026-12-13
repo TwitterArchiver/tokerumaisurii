@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      }
+    ],
+    "conversation_id": "2130805404745830571",
+    "created_at": "2026-12-11T03:34:49.000Z",
+    "display_text_range": [
+      9,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T04:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131231202480910773"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "137946654",
+          "start": 0,
+          "username": "zzxwill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131231202480910773",
+    "in_reply_to_user_id": "137946654",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130805404745830571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zzxwill 哇，我也好想能去IBM呀……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130805281324175360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIkHSbakAASxzm.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130805281336823808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIkHSebkAAxmpe.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2130805281366093824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIkHSlaMAAZxjC.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          }
+        ],
+        "conversation_id": "2130805404745830571",
+        "created_at": "2026-12-11T03:34:49.000Z",
+        "display_text_range": [
+          9,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T04:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131231202480910773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "137946654",
+              "start": 0,
+              "username": "zzxwill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131231202480910773",
+        "in_reply_to_user_id": "137946654",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130805404745830571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zzxwill 哇，我也好想能去IBM呀……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130805281324175360",
+            "3_2130805281336823808",
+            "3_2130805281366093824"
+          ]
+        },
+        "author_id": "137946654",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          }
+        ],
+        "conversation_id": "2130805404745830571",
+        "created_at": "2026-12-09T23:22:51.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T00:22:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130805404745830571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UPrpLFvDrx",
+              "end": 131,
+              "expanded_url": "https://x.com/zzxwill/status/2130805404745830571/photo/1",
+              "media_key": "3_2130805281324175360",
+              "start": 108,
+              "url": "https://t.co/UPrpLFvDrx"
+            },
+            {
+              "display_url": "pic.x.com/UPrpLFvDrx",
+              "end": 131,
+              "expanded_url": "https://x.com/zzxwill/status/2130805404745830571/photo/2",
+              "media_key": "3_2130805281336823808",
+              "start": 108,
+              "url": "https://t.co/UPrpLFvDrx"
+            },
+            {
+              "display_url": "pic.x.com/UPrpLFvDrx",
+              "end": 131,
+              "expanded_url": "https://x.com/zzxwill/status/2130805404745830571/photo/3",
+              "media_key": "3_2130805281366093824",
+              "start": 108,
+              "url": "https://t.co/UPrpLFvDrx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130805404745830571",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130805281324175360"
+          },
+          {
+            "media_key": "3_2130805281336823808"
+          },
+          {
+            "media_key": "3_2130805281366093824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1604,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我的老东家在历史上居然生产过秤？\n\nThink 一直是 IBM 的 slogan。以前在北京 IBM 的时候，每周五下午都不工作，我们叫 Think Friday，这个下午你在公司里可以有奇思妙想，可以去各种尝试。 https://t.co/UPrpLFvDrx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "魔法和奇迹都是存在的，兔耳朵的小虚空可以飘在半空中",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131231202480910773",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4702,
+          "following_count": 287,
+          "like_count": 153130,
+          "listed_count": 15,
+          "media_count": 1769,
+          "tweet_count": 26343
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-28T06:06:33.000Z",
+        "description": "AI Infra engineer @alibaba_cloud",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 18,
+                "username": "alibaba_cloud"
+              }
+            ]
+          }
+        },
+        "id": "137946654",
+        "is_identity_verified": false,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2131229371881161164",
+        "name": "zzxwill",
+        "pinned_tweet_id": "2122136055898144862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/137946654/1765117397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968671671675678720/Pu87BRd7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8672,
+          "following_count": 4467,
+          "like_count": 24270,
+          "listed_count": 46,
+          "media_count": 3172,
+          "tweet_count": 22842
+        },
+        "url": "",
+        "username": "zzxwill",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2126896253602869371",
+    "created_at": "2026-12-02T12:50:04.000Z",
+    "display_text_range": [
+      25,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:50:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128109445502943454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1667550141065097217",
+          "start": 0,
+          "username": "VP51Archive"
+        },
+        {
+          "end": 24,
+          "id": "1939486397691580416",
+          "start": 13,
+          "username": "YesImClair"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128109445502943454",
+    "in_reply_to_user_id": "1667550141065097217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128013982611157153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@VP51Archive @YesImClair 这个…有点风格差异吧…？（挠头）"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128013982611157153].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2128013982611157153",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2128013982611157153"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2126896253602869371",
+        "created_at": "2026-12-02T12:50:04.000Z",
+        "display_text_range": [
+          25,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:50:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128109445502943454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1667550141065097217",
+              "start": 0,
+              "username": "VP51Archive"
+            },
+            {
+              "end": 24,
+              "id": "1939486397691580416",
+              "start": 13,
+              "username": "YesImClair"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128109445502943454",
+        "in_reply_to_user_id": "1667550141065097217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128013982611157153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VP51Archive @YesImClair 这个…有点风格差异吧…？（挠头）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128109445502943454",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4601,
+          "following_count": 279,
+          "like_count": 150141,
+          "listed_count": 16,
+          "media_count": 1734,
+          "tweet_count": 25915
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-10T15:11:59.000Z",
+        "description": "Unperturbed",
+        "id": "1667550141065097217",
+        "is_identity_verified": false,
+        "location": "Lupinland",
+        "most_recent_tweet_id": "2125582025298268216",
+        "name": "alan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667550141065097217/1780371407",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062273197781798913/Apax_TvB_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 1625,
+          "like_count": 12219,
+          "listed_count": 1,
+          "media_count": 902,
+          "tweet_count": 12484
+        },
+        "url": "",
+        "username": "VP51Archive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-30T00:49:32.000Z",
+        "description": "transgender “terrorist”",
+        "id": "1939486397691580416",
+        "is_identity_verified": false,
+        "location": "67 yrs old",
+        "most_recent_tweet_id": "2128054355228320177",
+        "name": "Clair",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078152156725833731/Ps-RWDSe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1048,
+          "following_count": 37,
+          "like_count": 492,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 141
+        },
+        "url": "",
+        "username": "YesImClair",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

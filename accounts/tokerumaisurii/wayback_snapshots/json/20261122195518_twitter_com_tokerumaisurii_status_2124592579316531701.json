@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2124592579316531701",
+    "created_at": "2026-11-22T19:55:18.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T20:55:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124592579316531701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "819156480028856322",
+          "start": 3,
+          "username": "wanderoel"
+        },
+        {
+          "end": 23,
+          "id": "1649366440808681474",
+          "start": 15,
+          "username": "is_llll"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124592579316531701",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124432109997793422",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wanderoel: @is_llll 析构万理的基米公主"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2124592579316531701",
+        "created_at": "2026-11-22T19:55:18.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:55:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124592579316531701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "819156480028856322",
+              "start": 3,
+              "username": "wanderoel"
+            },
+            {
+              "end": 23,
+              "id": "1649366440808681474",
+              "start": 15,
+              "username": "is_llll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124592579316531701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124432109997793422",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wanderoel: @is_llll 析构万理的基米公主"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "819156480028856322",
+        "conversation_id": "2124325373009953223",
+        "created_at": "2026-11-22T09:17:39.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:17:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124432109997793422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1649366440808681474",
+              "start": 0,
+              "username": "is_llll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124432109997793422",
+        "in_reply_to_user_id": "1649366440808681474",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 599,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124325373009953223",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@is_llll 析构万理的基米公主"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124592579316531701",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4538,
+          "following_count": 274,
+          "like_count": 147947,
+          "listed_count": 18,
+          "media_count": 1705,
+          "tweet_count": 25582
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-11T12:18:18.000Z",
+        "description": "",
+        "id": "819156480028856322",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124562402788438089",
+        "name": "wanderoel",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1939358849988710400/eTrRlwxp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 1177,
+          "like_count": 555,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 20
+        },
+        "url": "",
+        "username": "wanderoel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2023-04-21T10:56:22.000Z",
+        "description": "06🇺🇸｜AI slop🚫｜English ver @is_lexo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "is_lexo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Vv_sA_MlSK03Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Vv_sA_MlSK03ZGU1",
+                "start": 0,
+                "url": "https://t.co/o22scQqc7S"
+              }
+            ]
+          }
+        },
+        "id": "1649366440808681474",
+        "is_identity_verified": false,
+        "location": "Rochester, NY",
+        "most_recent_tweet_id": "2124433225367883781",
+        "name": "LLLL🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649366440808681474/1721505437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1804666323064266752/D_saJw-I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4909,
+          "following_count": 936,
+          "like_count": 98314,
+          "listed_count": 12,
+          "media_count": 832,
+          "tweet_count": 7062
+        },
+        "url": "https://t.co/o22scQqc7S",
+        "username": "is_llll",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

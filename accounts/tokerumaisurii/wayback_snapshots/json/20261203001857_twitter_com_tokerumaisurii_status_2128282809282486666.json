@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2128282809282486666",
+    "created_at": "2026-12-03T00:18:57.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T01:18:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128282809282486666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "283511225",
+          "start": 3,
+          "username": "suwakopro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128282809282486666",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128259063846998196",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @suwakopro: 只要我们宣布人工智能是一场危机，就有理由成立人工智能部。有了部，就得有部长。部长忙不过来，当然愿意多配几位副部长。副部长要是也忙不过来，多半愿意在自己手下设两个司，谁乐意再来一位副部长，跟自己平起平坐呢？…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2128282809282486666",
+        "created_at": "2026-12-03T00:18:57.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:18:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128282809282486666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "283511225",
+              "start": 3,
+              "username": "suwakopro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128282809282486666",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128259063846998196",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @suwakopro: 只要我们宣布人工智能是一场危机，就有理由成立人工智能部。有了部，就得有部长。部长忙不过来，当然愿意多配几位副部长。副部长要是也忙不过来，多半愿意在自己手下设两个司，谁乐意再来一位副部长，跟自己平起平坐呢？…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "283511225",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2128259063846998196",
+        "created_at": "2026-12-02T22:44:36.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T23:44:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128259063846998196"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bboczeng/statu…",
+              "end": 126,
+              "expanded_url": "https://twitter.com/bboczeng/status/2128231094642422055",
+              "start": 103,
+              "url": "https://t.co/mkGWwDA8sB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128259063846998196",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "只要我们宣布人工智能是一场危机，就有理由成立人工智能部。有了部，就得有部长。部长忙不过来，当然愿意多配几位副部长。副部长要是也忙不过来，多半愿意在自己手下设两个司，谁乐意再来一位副部长，跟自己平起平坐呢？\n\n有了司长，还得配顾问、秘书和联络员。一个司负责评估风险，另一个司负责审查风险评估。两边意见不一致，部长只好再设个协调办公室。等到第二年去国会申请追加预算，部长把厚厚一摞报告往桌上一放：“如果人工智能危机没那么严重，我们这一部人怎么会忙成这样？”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 552,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128231094642422055",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "只要我们宣布人工智能是一场危机，就有理由成立人工智能部。有了部，就得有部长。部长忙不过来，当然愿意多配几位副部长。副部长要是也忙不过来，多半愿意在自己手下设两个司，谁乐意再来一位副部长，跟自己平起平坐呢？ https://t.co/mkGWwDA8sB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128282809282486666",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2127970162120724861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4614,
+          "following_count": 281,
+          "like_count": 150247,
+          "listed_count": 16,
+          "media_count": 1736,
+          "tweet_count": 25931
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-17T12:45:21.000Z",
+        "description": "🚀 e/acc 技术乐观主义者 | 🦀 |  東方 | 人鱼控 | 我们正在处在第六次康波周期的黎明 | 唯有开放模型才能阻止反乌托邦的未来",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "suwako.dev",
+                "end": 23,
+                "expanded_url": "http://suwako.dev",
+                "start": 0,
+                "url": "https://t.co/YXdJuK3lSY"
+              }
+            ]
+          }
+        },
+        "id": "283511225",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2128282625316151480",
+        "name": "Suwako — e/acc",
+        "pinned_tweet_id": "2122024185287540905",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/283511225/1756617481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077639275487825920/qeeWt0vC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3653,
+          "following_count": 892,
+          "like_count": 46449,
+          "listed_count": 21,
+          "media_count": 470,
+          "tweet_count": 19462
+        },
+        "url": "https://t.co/YXdJuK3lSY",
+        "username": "suwakopro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "1645481766226993163",
+          "name": "Swarm"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1276514328007467008",
+          "name": "Movies & TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1645481766226993163",
+          "name": "Swarm"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1645491688658411539",
+          "name": "Thriller series"
+        }
+      }
+    ],
+    "conversation_id": "2121931884682948637",
+    "created_at": "2026-11-16T03:02:19.000Z",
+    "display_text_range": [
+      23,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T04:02:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122163325903720479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "740784709878288384",
+          "start": 0,
+          "username": "tison1096"
+        },
+        {
+          "end": 22,
+          "id": "1594959396764672000",
+          "start": 11,
+          "username": "fanxing321"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122163325903720479",
+    "in_reply_to_user_id": "740784709878288384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121975501392916683",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tison1096 @fanxing321 请问就是命令的时候前面加个 /swarm 就可以了吗？那这样的话是整群智能体都按Orchestrator (Carbon)启动的意思吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645491688658411539",
+              "name": "Thriller series"
+            }
+          }
+        ],
+        "conversation_id": "2121931884682948637",
+        "created_at": "2026-11-16T03:02:19.000Z",
+        "display_text_range": [
+          23,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122163325903720479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "740784709878288384",
+              "start": 0,
+              "username": "tison1096"
+            },
+            {
+              "end": 22,
+              "id": "1594959396764672000",
+              "start": 11,
+              "username": "fanxing321"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122163325903720479",
+        "in_reply_to_user_id": "740784709878288384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121975501392916683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tison1096 @fanxing321 请问就是命令的时候前面加个 /swarm 就可以了吗？那这样的话是整群智能体都按Orchestrator (Carbon)启动的意思吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "740784709878288384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645491688658411539",
+              "name": "Thriller series"
+            }
+          }
+        ],
+        "conversation_id": "2121931884682948637",
+        "created_at": "2026-11-15T14:35:58.000Z",
+        "display_text_range": [
+          12,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:35:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121975501392916683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1594959396764672000",
+              "start": 0,
+              "username": "fanxing321"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121975501392916683",
+        "in_reply_to_user_id": "1594959396764672000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 653,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121975257091436600",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fanxing321 其实 Orchestrator (Carbon) + Swarm 消耗的速度比 Astra Max Fast 要慢，但是拦不住购入额度不足加重度使用了🥵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122163325903720479",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4613,
+          "following_count": 369,
+          "like_count": 145620,
+          "listed_count": 17,
+          "media_count": 1681,
+          "tweet_count": 25292
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-09T05:56:52.000Z",
+        "description": "Co-Founder @scopedbio\nBoard Director & Incubator Mentor @TheASF\nGitHub: https://t.co/7DIR5B8zsI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 11,
+                "username": "scopedbio"
+              },
+              {
+                "end": 63,
+                "start": 56,
+                "username": "TheASF"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/tisonkun/",
+                "end": 95,
+                "expanded_url": "https://github.com/tisonkun/",
+                "start": 72,
+                "url": "https://t.co/7DIR5B8zsI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "scopedb.io",
+                "end": 23,
+                "expanded_url": "https://www.scopedb.io",
+                "start": 0,
+                "url": "https://t.co/MomFR7uR6U"
+              }
+            ]
+          }
+        },
+        "id": "740784709878288384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122162831793766510",
+        "name": "tison",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/740784709878288384/1709387746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1071402420301778945/RqkZEVm-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10983,
+          "following_count": 162,
+          "like_count": 2509,
+          "listed_count": 101,
+          "media_count": 2479,
+          "tweet_count": 14166
+        },
+        "url": "https://t.co/MomFR7uR6U",
+        "username": "tison1096",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-22T07:42:17.000Z",
+        "description": "Founder & CEO, STARSRC Limited\n\nhttps://t.co/csSd8HHmNT: Forkable POSIX. Infinite Agent Compute.\n\n#buildinpublic",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 112,
+                "start": 98,
+                "tag": "buildinpublic"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/starsrc/Bowl",
+                "end": 55,
+                "expanded_url": "https://github.com/starsrc/Bowl",
+                "start": 32,
+                "url": "https://t.co/csSd8HHmNT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/starsrc/Bowl",
+                "end": 23,
+                "expanded_url": "https://github.com/starsrc/Bowl",
+                "start": 0,
+                "url": "https://t.co/csSd8HHmNT"
+              }
+            ]
+          }
+        },
+        "id": "1594959396764672000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122009149441790027",
+        "name": "FanXing",
+        "pinned_tweet_id": "2111129538717798537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1594959396764672000/1792229336",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901943865831235584/jRkbEE5I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2104,
+          "following_count": 465,
+          "like_count": 3015,
+          "listed_count": 7,
+          "media_count": 188,
+          "tweet_count": 2373
+        },
+        "url": "https://t.co/csSd8HHmNT",
+        "username": "fanxing321",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

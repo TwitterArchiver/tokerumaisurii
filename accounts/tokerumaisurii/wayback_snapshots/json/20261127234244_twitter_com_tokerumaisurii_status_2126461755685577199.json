@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2126232125758402747",
+    "created_at": "2026-11-27T23:42:44.000Z",
+    "display_text_range": [
+      11,
+      155
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T00:42:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126461755685577199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "283511225",
+          "start": 0,
+          "username": "suwakopro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126461755685577199",
+    "in_reply_to_user_id": "283511225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126232125758402747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@suwakopro 我感觉要看这个技术的物料要求有多高，西方我不知道，至少老中还是有大量搞homelab产这个的，如果homelab的成本和门槛巨降还是会很有打击（尤其是还有大部分老中消费水平根本没正价药那么高所以才没用上），这一点上药企估计会压力加大执法判刑力度提高风险成本来使自制药没法太便宜和广泛流通。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2126232125758402747",
+        "created_at": "2026-11-27T23:42:44.000Z",
+        "display_text_range": [
+          11,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T00:42:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126461755685577199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "283511225",
+              "start": 0,
+              "username": "suwakopro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126461755685577199",
+        "in_reply_to_user_id": "283511225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126232125758402747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@suwakopro 我感觉要看这个技术的物料要求有多高，西方我不知道，至少老中还是有大量搞homelab产这个的，如果homelab的成本和门槛巨降还是会很有打击（尤其是还有大部分老中消费水平根本没正价药那么高所以才没用上），这一点上药企估计会压力加大执法判刑力度提高风险成本来使自制药没法太便宜和广泛流通。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "283511225",
+        "conversation_id": "2126232125758402747",
+        "created_at": "2026-11-27T08:30:16.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126232125758402747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maxmarchione/s…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/maxmarchione/status/2125985690127413530",
+              "start": 28,
+              "url": "https://t.co/YUvBTPV8Ux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126232125758402747",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 207,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125985690127413530",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这很酷，但是他不会减少药价，药价一般不是按照成本定价的 https://t.co/YUvBTPV8Ux"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126461755685577199",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2125444868965126319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4576,
+          "following_count": 278,
+          "like_count": 149127,
+          "listed_count": 18,
+          "media_count": 1724,
+          "tweet_count": 25770
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-17T12:45:21.000Z",
+        "description": "🚀 e/acc 技术乐观主义者 | 🦀 |  東方 | 人鱼控 | 我们正在处在第六次康波周期的黎明 | 唯有开放模型才能阻止反乌托邦的未来",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "suwako.dev",
+                "end": 23,
+                "expanded_url": "http://suwako.dev",
+                "start": 0,
+                "url": "https://t.co/YXdJuK3lSY"
+              }
+            ]
+          }
+        },
+        "id": "283511225",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2126384530189963420",
+        "name": "Suwako — e/acc",
+        "pinned_tweet_id": "2122024185287540905",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/283511225/1756617481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077639275487825920/qeeWt0vC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3611,
+          "following_count": 884,
+          "like_count": 45617,
+          "listed_count": 23,
+          "media_count": 457,
+          "tweet_count": 19144
+        },
+        "url": "https://t.co/YXdJuK3lSY",
+        "username": "suwakopro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

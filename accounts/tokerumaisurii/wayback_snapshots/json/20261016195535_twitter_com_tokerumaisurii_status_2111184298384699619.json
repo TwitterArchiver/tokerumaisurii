@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111184263227809792"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026325466",
+          "name": "IBM"
+        }
+      }
+    ],
+    "conversation_id": "2111184298384699619",
+    "created_at": "2026-10-16T19:55:35.000Z",
+    "display_text_range": [
+      0,
+      156
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T20:55:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111184298384699619"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/NJqBcx8U0v",
+          "end": 180,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2111184298384699619/video/1",
+          "media_key": "13_2111184263227809792",
+          "start": 157,
+          "url": "https://t.co/NJqBcx8U0v"
+        },
+        {
+          "display_url": "x.com/tokerumaisurii…",
+          "end": 204,
+          "expanded_url": "https://twitter.com/tokerumaisurii/status/2110047965591241006",
+          "start": 181,
+          "url": "https://t.co/lWd47MoTqG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111184298384699619",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2111184263227809792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110047965591241006",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "新增了安卓原生的验证码检测和快速拷贝。\nAOSP中存在原生的验证码判断和摘取功能，依赖libtextclassifier实现，但只有英语在内的六个语言的“判断是否为验证码”支持，且除了英语都没有“识别具体哪段是码，并在通知上给出快速复制按钮”支持。\n让Claude帮忙补了中文对应，还是没国内系统厉害但聊胜于无。 https://t.co/NJqBcx8U0v https://t.co/lWd47MoTqG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20084,
+        "height": 2688,
+        "media_key": "13_2111184263227809792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111184263227809792/img/V3bLZAUDCMk1XalW.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111184263227809792/vid/avc1/480x1060/wmfiTSiKGFxMupC5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111184263227809792/vid/avc1/720x1590/H87nyVWU-BohwXOU.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111184263227809792/vid/avc1/320x706/hF6GLhihDZP7M0Jg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111184263227809792/pl/y6ssXcKUWIyJOpL4.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111184263227809792/vid/avc1/1216x2688/oqvPW7mchks7lHn9.mp4"
+          }
+        ],
+        "width": 1216
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110047961312813056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhlcPkWYAAO3Qi.jpg",
+        "width": 927
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110047961346371584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhlcPsWcAAvWia.jpg",
+        "width": 926
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111184263227809792"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          }
+        ],
+        "conversation_id": "2111184298384699619",
+        "created_at": "2026-10-16T19:55:35.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T20:55:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111184298384699619"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NJqBcx8U0v",
+              "end": 180,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2111184298384699619/video/1",
+              "media_key": "13_2111184263227809792",
+              "start": 157,
+              "url": "https://t.co/NJqBcx8U0v"
+            },
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 204,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2110047965591241006",
+              "start": 181,
+              "url": "https://t.co/lWd47MoTqG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111184298384699619",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111184263227809792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110047965591241006",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "新增了安卓原生的验证码检测和快速拷贝。\nAOSP中存在原生的验证码判断和摘取功能，依赖libtextclassifier实现，但只有英语在内的六个语言的“判断是否为验证码”支持，且除了英语都没有“识别具体哪段是码，并在通知上给出快速复制按钮”支持。\n让Claude帮忙补了中文对应，还是没国内系统厉害但聊胜于无。 https://t.co/NJqBcx8U0v https://t.co/lWd47MoTqG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110047961312813056",
+            "3_2110047961346371584"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026325466",
+              "name": "IBM"
+            }
+          }
+        ],
+        "conversation_id": "2110047965591241006",
+        "created_at": "2026-10-13T16:40:12.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:40:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110047965591241006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HLmfPD6gnC",
+              "end": 133,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+              "media_key": "3_2110047961312813056",
+              "start": 110,
+              "url": "https://t.co/HLmfPD6gnC"
+            },
+            {
+              "display_url": "pic.x.com/HLmfPD6gnC",
+              "end": 133,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110047965591241006/photo/1",
+              "media_key": "3_2110047961346371584",
+              "start": 110,
+              "url": "https://t.co/HLmfPD6gnC"
+            },
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/tokerumaisurii/status/2104273781372174604",
+              "start": 134,
+              "url": "https://t.co/uYgzoBHo0f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110047965591241006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110047961312813056"
+          },
+          {
+            "media_key": "3_2110047961346371584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 425,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104273781372174604",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "闲着做了点非功能性的变化，把系统默认字体换成了IBM Plex系，很优雅吧。\n简体中文主要用械黑GB（Frex Sans GB），缺字部分回退IBM Plex Sans SC，再缺回退自带的Noto Sans CJK。 https://t.co/HLmfPD6gnC https://t.co/uYgzoBHo0f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ maimai 15076 オンゲキ R:FA.1 16.778 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 124,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 101,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111184298384699619",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2106617527715684702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4532,
+          "following_count": 366,
+          "like_count": 139582,
+          "listed_count": 18,
+          "media_count": 1621,
+          "tweet_count": 24503
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

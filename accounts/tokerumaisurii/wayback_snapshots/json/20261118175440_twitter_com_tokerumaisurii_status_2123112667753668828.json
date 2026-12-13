@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2123077959200436294",
+    "created_at": "2026-11-18T17:54:40.000Z",
+    "display_text_range": [
+      11,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:54:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123112667753668828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "4839026072",
+          "start": 0,
+          "username": "Ryusoohow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123112667753668828",
+    "in_reply_to_user_id": "4839026072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123110217013682621",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ryusoohow 所以我说的就是打算把所有技术参数默认隐藏起来呀？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2123077959200436294",
+        "created_at": "2026-11-18T17:54:40.000Z",
+        "display_text_range": [
+          11,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:54:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123112667753668828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4839026072",
+              "start": 0,
+              "username": "Ryusoohow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123112667753668828",
+        "in_reply_to_user_id": "4839026072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123110217013682621",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ryusoohow 所以我说的就是打算把所有技术参数默认隐藏起来呀？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4839026072",
+        "conversation_id": "2123077959200436294",
+        "created_at": "2026-11-18T17:44:55.000Z",
+        "display_text_range": [
+          16,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:44:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123110217013682621"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123110217013682621",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123077959200436294",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 如果你把一个面向C端的应用留着一堆硬盒的技术参数的话，你只会收到一堆无穷无尽的投诉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123112667753668828",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4534,
+          "following_count": 270,
+          "like_count": 146715,
+          "listed_count": 17,
+          "media_count": 1688,
+          "tweet_count": 25396
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-31T08:35:19.000Z",
+        "description": "这是我的个人博客 https://t.co/UaYnyfpKs5",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fand.dev",
+                "end": 32,
+                "expanded_url": "http://fand.dev",
+                "start": 9,
+                "url": "https://t.co/UaYnyfpKs5"
+              }
+            ]
+          }
+        },
+        "id": "4839026072",
+        "is_identity_verified": false,
+        "location": "🇰🇷",
+        "most_recent_tweet_id": "2123112431170044306",
+        "name": "Mint",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4839026072/1784618540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111560831142096896/3FW-yeDt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 171,
+          "like_count": 4154,
+          "listed_count": 2,
+          "media_count": 155,
+          "tweet_count": 2063
+        },
+        "url": "",
+        "username": "Ryusoohow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

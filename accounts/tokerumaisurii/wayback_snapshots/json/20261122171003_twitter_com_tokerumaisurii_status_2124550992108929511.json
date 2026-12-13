@@ -1,0 +1,568 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2124550992108929511",
+    "created_at": "2026-11-22T17:10:03.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T18:10:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124550992108929511"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/akendfieldjp/s…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/akendfieldjp/status/2124132677049807212",
+          "start": 41,
+          "url": "https://t.co/N2boMdKyV4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124550992108929511",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124132677049807212",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "无论是名字还是封面都太漂亮了，如果是一场演唱会的话感觉倾家荡产都会想要去看的吧。 https://t.co/N2boMdKyV4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2124132668225069056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpvaFlboAAEvRX.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2124550992108929511",
+        "created_at": "2026-11-22T17:10:03.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:10:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124550992108929511"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akendfieldjp/s…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/akendfieldjp/status/2124132677049807212",
+              "start": 41,
+              "url": "https://t.co/N2boMdKyV4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124550992108929511",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124132677049807212",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无论是名字还是封面都太漂亮了，如果是一场演唱会的话感觉倾家荡产都会想要去看的吧。 https://t.co/N2boMdKyV4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124132668225069056"
+          ]
+        },
+        "author_id": "1501137618150760448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2124132677049807212",
+        "created_at": "2026-11-21T13:27:49.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:28:48.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124117827707891846",
+          "2124132677049807212"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 1,
+              "tag": "エンドフィールド特番"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ngb6cux2Aq",
+              "end": 179,
+              "expanded_url": "https://x.com/AKEndfieldJP/status/2124132677049807212/photo/1",
+              "media_key": "3_2124132668225069056",
+              "start": 156,
+              "url": "https://t.co/Ngb6cux2Aq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124132677049807212",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124132668225069056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 12,
+                "start": 1,
+                "tag": "エンドフィールド特番"
+              },
+              {
+                "end": 196,
+                "start": 187,
+                "tag": "エンドフィールド"
+              }
+            ]
+          },
+          "text": "【#エンドフィールド特番 情報公開】\n/\n『アークナイツ：エンドフィールド』× 銀座三越\nコラボ「星降るフィナーレ」開催決定！\n\\\n\n新作グッズに加え\n各ブランドとのコラボ商品も登場！\n\n11月24日（火）より、情報を順次公開予定！\n\n📅開催期間\n12月16日(水)～12月21日(月)\n\n📍銀座三越 新館7階 催物会場\n（GINZA クリスマスマーケット 2026内）\n\n#エンドフィールド"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 560,
+          "impression_count": 248727,
+          "like_count": 5472,
+          "quote_count": 164,
+          "reply_count": 12,
+          "retweet_count": 1159
+        },
+        "reply_settings": "everyone",
+        "text": "【#エンドフィールド特番 情報公開】\n/\n『アークナイツ：エンドフィールド』× 銀座三越\nコラボ「星降るフィナーレ」開催決定！\n\\\n\n新作グッズに加え\n各ブランドとのコラボ商品も登場！\n\n11月24日（火）より、情報を順次公開予定！\n\n📅開催期間\n12月16日(水)～12月21日(月)\n\n📍銀座三越 新館7階 https://t.co/Ngb6cux2Aq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "Gomennasorry Imma Kms\n我的人生从头到尾都失败了",
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124550992108929511",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4537,
+          "following_count": 274,
+          "like_count": 147906,
+          "listed_count": 18,
+          "media_count": 1705,
+          "tweet_count": 25573
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-08T10:07:58.000Z",
+        "description": "#エンドフィールド 2026年1月22日に配信開始！\nダウンロードしてPS5/iOS/Android/PCでプレイ▶\nhttps://t.co/MeMhuOUJly\n\n◆GRYPHLINEが贈る3Dリアルタイム戦略RPG「#アークナイツエンドフィールド」の公式アカウント◆",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "エンドフィールド"
+              },
+              {
+                "end": 126,
+                "start": 111,
+                "tag": "アークナイツエンドフィールド"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "akendfield.gryphline.com/d27t/a992cp4x",
+                "end": 82,
+                "expanded_url": "https://akendfield.gryphline.com/d27t/a992cp4x",
+                "start": 59,
+                "url": "https://t.co/MeMhuOUJly"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@arknightsendf…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@arknightsendfieldJP",
+                "start": 0,
+                "url": "https://t.co/UYlZXgv0po"
+              }
+            ]
+          }
+        },
+        "id": "1501137618150760448",
+        "is_identity_verified": false,
+        "location": "タロII",
+        "most_recent_tweet_id": "2124450315541873082",
+        "name": "アークナイツ：エンドフィールド",
+        "pinned_tweet_id": "2124104285713776940",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1501137618150760448/1795263170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984223053996507136/cqoXlK8d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513069,
+          "following_count": 6,
+          "like_count": 100,
+          "listed_count": 1972,
+          "media_count": 1116,
+          "tweet_count": 1276
+        },
+        "url": "https://t.co/UYlZXgv0po",
+        "username": "AKEndfieldJP",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

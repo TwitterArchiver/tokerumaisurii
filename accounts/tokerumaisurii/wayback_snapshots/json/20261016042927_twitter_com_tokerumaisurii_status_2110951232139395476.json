@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "conversation_id": "2110929600356168160",
+    "created_at": "2026-10-16T04:29:27.000Z",
+    "display_text_range": [
+      10,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T05:29:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110951232139395476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1962556266196418560",
+          "start": 0,
+          "username": "HCl_Chen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/tokerumaisurii…",
+          "end": 33,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2110951170495873476?s=46",
+          "start": 10,
+          "url": "https://t.co/eVGfwBopUs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110951232139395476",
+    "in_reply_to_user_id": "1962556266196418560",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110951170495873476",
+        "type": "quoted"
+      },
+      {
+        "id": "2110941393099120754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HCl_Chen https://t.co/eVGfwBopUs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 899,
+        "media_key": "3_2110951165978349570",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUua5rJWEAIHJ5z.jpg",
+        "width": 1290
+      },
+      {
+        "height": 900,
+        "media_key": "3_2110951166108459008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUua5roXYAAPiLA.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "conversation_id": "2110929600356168160",
+        "created_at": "2026-10-16T04:29:27.000Z",
+        "display_text_range": [
+          10,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:29:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110951232139395476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1962556266196418560",
+              "start": 0,
+              "username": "HCl_Chen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/tokerumaisurii…",
+              "end": 33,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110951170495873476?s=46",
+              "start": 10,
+              "url": "https://t.co/eVGfwBopUs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110951232139395476",
+        "in_reply_to_user_id": "1962556266196418560",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110951170495873476",
+            "type": "quoted"
+          },
+          {
+            "id": "2110941393099120754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HCl_Chen https://t.co/eVGfwBopUs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962556266196418560",
+        "conversation_id": "2110929600356168160",
+        "created_at": "2026-10-16T03:50:22.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T04:50:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110941393099120754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1903099585129816064",
+              "start": 0,
+              "username": "tokerumaisurii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110941393099120754",
+        "in_reply_to_user_id": "1903099585129816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110941268964467059",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokerumaisurii 好厉害的平台（）医保覆盖吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110951165978349570",
+            "3_2110951166108459008"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "conversation_id": "2110929600356168160",
+        "created_at": "2026-10-16T04:29:13.000Z",
+        "display_text_range": [
+          12,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:29:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110951170495873476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "955752172926377984",
+              "start": 0,
+              "username": "Sphere_Hua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hv4oNhCqZ5",
+              "end": 150,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110951170495873476/photo/1",
+              "media_key": "3_2110951165978349570",
+              "start": 127,
+              "url": "https://t.co/Hv4oNhCqZ5"
+            },
+            {
+              "display_url": "pic.x.com/Hv4oNhCqZ5",
+              "end": 150,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2110951170495873476/photo/1",
+              "media_key": "3_2110951166108459008",
+              "start": 127,
+              "url": "https://t.co/Hv4oNhCqZ5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110951170495873476",
+        "in_reply_to_user_id": "955752172926377984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110951165978349570"
+          },
+          {
+            "media_key": "3_2110951166108459008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110941715875971332",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sphere_Hua 我毕业了保险过期了所以这次是自费的，之前用学生GreenShield可以报（虽然理应不报）。\n比如之前也都开过Ozempic/Mounjaro，我的保险大概报销七成左右。\n\n现在好像有通用名药物的司美格鲁肽了，应该也能便宜很多。 https://t.co/Hv4oNhCqZ5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ maimai 15076 オンゲキ R:FA.1 16.778 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 124,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 101,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110951232139395476",
+        "name": "小虚空🍥",
+        "pinned_tweet_id": "2106617527715684702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4530,
+          "following_count": 366,
+          "like_count": 139378,
+          "listed_count": 18,
+          "media_count": 1620,
+          "tweet_count": 24475
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T16:41:00.000Z",
+        "description": "稀盐酸 任意人称代词 MTX\nA cup of 0.1M HCl(aq）\n前化竞人，BBO，BCHO，CCHO老登\n没闯出名堂的家伙\nUofTSG G2 LifeSci（药学支系） 在读\n政治取向 人权/进步/生产",
+        "id": "1962556266196418560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110941393099120754",
+        "name": "HCl_HClO",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000629619783872521/Q3L3wRRQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 173,
+          "like_count": 853,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 1419
+        },
+        "url": "",
+        "username": "HCl_Chen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-23T10:40:49.000Z",
+        "description": "然而我还在病床上躺着，令人感叹。\n在🇨🇦大学生，常驻YYZ，XMN出没频繁\n希望和世界各地的人交朋友捏",
+        "id": "955752172926377984",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2110941715875971332",
+        "name": "我是化学成精",
+        "pinned_tweet_id": "1945602456173334856",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/955752172926377984/1751425836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847681096261259267/eBKNDhhN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 298,
+          "like_count": 22146,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "Sphere_Hua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

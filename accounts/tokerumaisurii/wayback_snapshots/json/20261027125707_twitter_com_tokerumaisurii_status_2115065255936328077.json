@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Ethereum Cryptocurrency",
+          "id": "1007361429752594432",
+          "name": "Ethereum cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Ethereum Cryptocurrency",
+          "id": "1007361429752594432",
+          "name": "Ethereum cryptocurrency"
+        }
+      }
+    ],
+    "conversation_id": "2114867102154629606",
+    "created_at": "2026-10-27T12:57:07.000Z",
+    "display_text_range": [
+      24,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:57:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115065255936328077"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1638582940908019715",
+          "start": 0,
+          "username": "Hikari_Bai"
+        },
+        {
+          "end": 23,
+          "id": "849068294317502464",
+          "start": 12,
+          "username": "zeroxiami1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115065255936328077",
+    "in_reply_to_user_id": "1638582940908019715",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114918575387594902",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hikari_Bai @zeroxiami1 我把你们这段评论截给Claude给我补课基础知识但是没截到原文，结果讲了半天我才意识到Claude按ETH没被推翻讲的，把原文发过去直接卡着大思考了好久……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1725,
+        "media_key": "3_2114918570979115008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmzPCgWQAAjlRM.jpg",
+        "width": 1438
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2114867102154629606",
+        "created_at": "2026-10-27T12:57:07.000Z",
+        "display_text_range": [
+          24,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:57:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115065255936328077"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1638582940908019715",
+              "start": 0,
+              "username": "Hikari_Bai"
+            },
+            {
+              "end": 23,
+              "id": "849068294317502464",
+              "start": 12,
+              "username": "zeroxiami1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115065255936328077",
+        "in_reply_to_user_id": "1638582940908019715",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114918575387594902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hikari_Bai @zeroxiami1 我把你们这段评论截给Claude给我补课基础知识但是没截到原文，结果讲了半天我才意识到Claude按ETH没被推翻讲的，把原文发过去直接卡着大思考了好久……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114918570979115008"
+          ]
+        },
+        "author_id": "1638582940908019715",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2114867102154629606",
+        "created_at": "2026-10-27T03:14:16.000Z",
+        "display_text_range": [
+          12,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T04:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114918575387594902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "849068294317502464",
+              "start": 0,
+              "username": "zeroxiami1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vNl4hxum6Q",
+              "end": 146,
+              "expanded_url": "https://x.com/Hikari_Bai/status/2114918575387594902/photo/1",
+              "media_key": "3_2114918570979115008",
+              "start": 123,
+              "url": "https://t.co/vNl4hxum6Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114918575387594902",
+        "in_reply_to_user_id": "849068294317502464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114918570979115008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1102,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114917043287781782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zeroxiami1 ETH绝对不是什么复杂度圈子里自娱自乐的小结果，虽然我不是做TCS的，但是我感觉说这玩意顶了整个现在Algorithm Design的1/3边天也不为过。。。夸张点说，把ETH证否了相当于我们往P=NP都迈出了很一步😇🤗 https://t.co/vNl4hxum6Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115065255936328077",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4573,
+          "following_count": 367,
+          "like_count": 141906,
+          "listed_count": 17,
+          "media_count": 1647,
+          "tweet_count": 24822
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-22T16:46:36.000Z",
+        "description": "是折跃在2.5次元的白菜心～\n\n虽然不会有三次涩图\n\n但还是希望推止于推www",
+        "id": "1638582940908019715",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115063960961507678",
+        "name": "白辰晞_Hikari",
+        "pinned_tweet_id": "1986227016627036294",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1744489154040172544/6xBI873o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 673,
+          "following_count": 237,
+          "like_count": 360,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 559
+        },
+        "url": "",
+        "username": "Hikari_Bai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-04T01:17:11.000Z",
+        "description": "记录一下一些电波/日常/学术碎碎念",
+        "id": "849068294317502464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114923026772873348",
+        "name": "zeroxiami",
+        "pinned_tweet_id": "1838718651450487106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/849068294317502464/1727218981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1838715493059903488/zOdI9Vsd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 248,
+          "like_count": 223,
+          "listed_count": 2,
+          "media_count": 2312,
+          "tweet_count": 4560
+        },
+        "url": "",
+        "username": "zeroxiami1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

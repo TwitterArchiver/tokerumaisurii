@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121608046040248320"
+      ]
+    },
+    "author_id": "1903099585129816064",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "description": "Apple Safari",
+          "id": "10052778503",
+          "name": "Apple Safari"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      }
+    ],
+    "conversation_id": "2121608088411058528",
+    "created_at": "2026-11-14T14:16:00.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T15:16:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121608088411058528"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/QCWbaXS0t7",
+          "end": 112,
+          "expanded_url": "https://x.com/tokerumaisurii/status/2121608088411058528/video/1",
+          "media_key": "13_2121608046040248320",
+          "start": 89,
+          "url": "https://t.co/QCWbaXS0t7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121608088411058528",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121608046040248320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Apple今年最让我舒服的更新：\nSafari 27.3里，对于很长无法在一行内展示完的链接，只要你点一下输入框（传达出需要细致操作的意图），它就会把输入框展开到全高方便操作。 https://t.co/QCWbaXS0t7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5651,
+        "height": 2796,
+        "media_key": "13_2121608046040248320",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121608046040248320/img/gbObxnZfj6MGx93R.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121608046040248320/pl/v5X_u2hnzAS4WNCc.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121608046040248320/vid/avc1/1290x2796/OF24Ryt3ojkq6q7i.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121608046040248320/vid/avc1/320x692/gJCNDeLQl8vZKQqz.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121608046040248320/vid/avc1/480x1040/ojxIXLUZStDB2snQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121608046040248320/vid/avc1/720x1560/G0qY_ZrALSnA_oYG.mp4"
+          }
+        ],
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121608046040248320"
+          ]
+        },
+        "author_id": "1903099585129816064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple Safari",
+              "id": "10052778503",
+              "name": "Apple Safari"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2121608088411058528",
+        "created_at": "2026-11-14T14:16:00.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121608088411058528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QCWbaXS0t7",
+              "end": 112,
+              "expanded_url": "https://x.com/tokerumaisurii/status/2121608088411058528/video/1",
+              "media_key": "13_2121608046040248320",
+              "start": 89,
+              "url": "https://t.co/QCWbaXS0t7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121608088411058528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121608046040248320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Apple今年最让我舒服的更新：\nSafari 27.3里，对于很长无法在一行内展示完的链接，只要你点一下输入框（传达出需要细致操作的意图），它就会把输入框展开到全高方便操作。 https://t.co/QCWbaXS0t7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-21T15:01:17.000Z",
+        "description": "虚空猫猫鱼 ¦ 我等心友🪼 @VentusUta :: 🎇 @Opiumash :: 🐱 @_rawSalmon ¦ 喜欢舞萌和音击 梦想打出东方将 ¦ https://t.co/2EQB4n0UDr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "VentusUta"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Opiumash"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "_rawSalmon"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/c13h16n2.hcl",
+                "end": 100,
+                "expanded_url": "https://ngl.link/c13h16n2.hcl",
+                "start": 77,
+                "url": "https://t.co/2EQB4n0UDr"
+              }
+            ]
+          }
+        },
+        "id": "1903099585129816064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121608088411058528",
+        "name": "小虚空🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903099585129816064/1743970554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037110980358868993/9NOxcDIU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4608,
+          "following_count": 369,
+          "like_count": 145237,
+          "listed_count": 17,
+          "media_count": 1679,
+          "tweet_count": 25240
+        },
+        "url": "",
+        "username": "tokerumaisurii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
